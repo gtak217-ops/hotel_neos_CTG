@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neos Hotel Cartagena | Lujo, Confort y Ubicación Privilegiada en Manga</title>
+  <meta name="description" content="Descubra Neos Hotel en Manga, Cartagena. Habitaciones modernas, WiFi de alta velocidad, parqueadero y atención personalizada a 7 min del Centro Histórico. Solicite su cotización al mejor precio garantizado.">
+
+  <!-- Tailwind CSS & Plugins -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  
+  <!-- Google Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container": "#f0eded",
+            "on-surface": "#1b1c1c",
+            "tertiary": "#006195",
+            "primary-fixed-dim": "#ffb5a0",
+            "tertiary-fixed-dim": "#94ccff",
+            "surface-container-low": "#f6f3f2",
+            "inverse-surface": "#1e1e1e",
+            "on-tertiary-container": "#fdfcff",
+            "secondary-fixed": "#ffe088",
+            "surface-container-high": "#eae7e7",
+            "secondary-fixed-dim": "#e9c349",
+            "outline": "#89726c",
+            "inverse-primary": "#ffb5a0",
+            "surface-bright": "#fcf9f8",
+            "on-background": "#1b1c1c",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#9c4329",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#0d7ab9",
+            "surface-variant": "#e4e2e1",
+            "on-error": "#ffffff",
+            "on-secondary-fixed-variant": "#574500",
+            "outline-variant": "#dcc1ba",
+            "on-tertiary-fixed": "#001d32",
+            "on-secondary-fixed": "#241a00",
+            "primary-container": "#b8583d",
+            "surface-dim": "#dcd9d9",
+            "primary-fixed": "#ffdbd1",
+            "on-primary-fixed-variant": "#7d2c14",
+            "on-secondary-container": "#745c00",
+            "primary": "#994127",
+            "surface-container-lowest": "#ffffff",
+            "on-error-container": "#93000a",
+            "secondary-container": "#fed65b",
+            "surface-container-highest": "#e4e2e1",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#f3f0f0",
+            "on-primary-container": "#fffbff",
+            "on-secondary": "#ffffff",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#3b0900",
+            "secondary": "#735c00",
+            "surface": "#fcf9f8",
+            "on-surface-variant": "#56423d",
+            "on-tertiary-fixed-variant": "#004b74",
+            "background": "#fcf9f8",
+            "tertiary-fixed": "#cde5ff"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            "sans": ["Montserrat", "sans-serif"],
+            "display": ["Playfair Display", "serif"],
+            "label-lg": ["Montserrat", "sans-serif"],
+            "headline-lg": ["Playfair Display", "serif"]
+          },
+          boxShadow: {
+            "warm": "0 12px 32px -4px rgba(153, 65, 39, 0.08)",
+            "warm-lg": "0 20px 40px -8px rgba(153, 65, 39, 0.15)",
+            "gold": "0 8px 24px -2px rgba(115, 92, 0, 0.12)"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .parallax-hero {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    .text-shadow-custom {
+      text-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .glass-panel {
+      background: rgba(252, 249, 248, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .dark .glass-panel {
+      background: rgba(30, 30, 30, 0.85);
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f0eded;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #994127;
+      border-radius: 4px;
+    }
+    .step-active {
+      border-color: #994127 !important;
+      color: #994127 !important;
+    }
+    .step-completed {
+      background-color: #994127 !important;
+      color: #ffffff !important;
+      border-color: #994127 !important;
+    }
+  </style>
+</head>
+<body class="bg-background dark:bg-zinc-900 text-on-surface dark:text-gray-100 font-sans selection:bg-primary/20 selection:text-primary transition-colors duration-300">
+
+  <!-- Top Announcement Bar -->
+  <aside aria-label="Anuncio especial" class="bg-primary text-on-primary text-xs py-2 px-4 text-center font-medium tracking-wide flex justify-center items-center gap-2">
+    <span class="material-symbols-outlined text-sm">auto_awesome</span>
+    <span><strong>Garantía de Mejor Tarifa Directa:</strong> Cotice en nuestra web y reciba hasta 15% de descuento vs. Booking</span>
+    <span class="hidden md:inline text-white/70">| Atendemos cotizaciones corporativas en < 15 min</span>
+  </aside>
+
+  <!-- Top Navigation Bar -->
+  <nav class="sticky top-0 w-full z-40 bg-surface/90 dark:bg-zinc-900/90 backdrop-blur-md border-b border-outline-variant/20 shadow-sm transition-all duration-300" id="navbar">
+    <div class="flex justify-between items-center h-20 px-4 md:px-8 max-w-7xl mx-auto">
+      <a href="#" class="flex items-center gap-2 group">
+        <span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">hotel</span>
+        <div class="flex flex-col">
+          <span class="font-display text-xl font-bold tracking-tight text-primary dark:text-inverse-primary leading-tight">Neos Hotel</span>
+          <span class="text-[10px] uppercase tracking-[0.25em] text-secondary dark:text-secondary-fixed font-semibold">Cartagena • Manga</span>
+        </div>
+      </a>
+
+      <div class="hidden lg:flex items-center space-x-8 text-sm font-semibold tracking-wider text-on-surface-variant dark:text-gray-300">
+        <a href="#habitaciones" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Habitaciones</a>
+        <a href="#servicios" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Servicios</a>
+        <a href="#ubicacion" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Ubicación</a>
+        <a href="#viajeros" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">¿Por qué elegirnos?</a>
+        <a href="#faq" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Preguntas</a>
+      </div>
+
+      <div class="hidden sm:flex items-center gap-4">
+        <button id="themeToggle" title="Cambiar tema" class="p-2 rounded-full hover:bg-surface-container-high dark:hover:bg-zinc-800 text-on-surface-variant transition-colors">
+          <span class="material-symbols-outlined text-xl block dark:hidden">dark_mode</span>
+          <span class="material-symbols-outlined text-xl hidden dark:block text-amber-400">light_mode</span>
+        </button>
+        <a href="#cotizar" class="bg-primary text-on-primary px-6 py-2.5 rounded-lg text-sm font-semibold tracking-wide hover:bg-primary-container transition-all duration-300 shadow-warm hover:shadow-warm-lg active:scale-95 flex items-center gap-2">
+          <span class="material-symbols-outlined text-lg">edit_calendar</span>
+          <span>Cotizar mi Estadía</span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-2 sm:hidden">
+        <button id="themeToggleMobile" class="p-2 text-on-surface-variant">
+          <span class="material-symbols-outlined text-xl block dark:hidden">dark_mode</span>
+          <span class="material-symbols-outlined text-xl hidden dark:block text-amber-400">light_mode</span>
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir menú" class="p-2 rounded-lg hover:bg-surface-container-high dark:hover:bg-zinc-800 text-primary">
+          <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden sm:hidden border-t border-outline-variant/20 bg-surface dark:bg-zinc-900 px-6 py-6 space-y-4 shadow-xl">
+      <a href="#habitaciones" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Habitaciones</a>
+      <a href="#servicios" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Servicios & Amenidades</a>
+      <a href="#ubicacion" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Ubicación Destino Manga</a>
+      <a href="#viajeros" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Para Negocios y Turismo</a>
+      <a href="#faq" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Preguntas Frecuentes</a>
+      <div class="pt-4">
+        <a href="#cotizar" class="w-full bg-primary text-on-primary text-center px-6 py-3 rounded-lg font-semibold block shadow-warm">
+          Cotizar mi Estadía a Medida
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <div class="w-full h-full parallax-hero scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAYBnA_QcBHRTQ8BV1PRhKYJ2D_VD6luV_4sIA--8_6C80zP1kuRbyubufAkbQVJUXiZITbq_A56gc8bmlWMGTQuRg0fP70d7wqiYrFfcZPJea-7xj4MIVuUamekBSs_dz58Lk-urxg5BY3hhHnXgJJ0O8nD95VX3c356egqzKto5qFWI_9dbRAZMXYFnF_54TXrb6XHhniK8KUvrNaFPcxHSY-GD_GZBNH1cRju4IY9BVRMLDyQXT2LxcST-nxNwXW0_eJtbJLhQ')"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20"></div>
+    </div>
+
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto py-20 text-white">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-6 animate-pulse">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span class="text-xs uppercase tracking-widest font-semibold text-white/90">Barrio Residencial Manga • Tranquilidad & Confort</span>
+      </div>
+
+      <h1 class="font-display text-4xl md:text-6xl lg:text-7xl font-bold mb-6 text-shadow-custom leading-tight">
+        Tu mejor estadía en el corazón de Cartagena
+      </h1>
+
+      <p class="font-sans text-lg md:text-xl mb-8 max-w-2xl mx-auto opacity-95 text-shadow-custom font-light leading-relaxed">
+        Ubicación privilegiada en Manga, confort superior y el mejor precio garantizado para su viaje corporativo o vacacional.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+        <a href="#cotizar" class="w-full sm:w-auto bg-primary text-on-primary px-8 py-4 rounded-lg font-semibold tracking-wide hover:bg-primary-container transition-all duration-300 shadow-warm-lg flex items-center justify-center gap-3 text-base group">
+          <span>Diseñar Mi Estadía a Medida</span>
+          <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+        </a>
+        <a href="#habitaciones" class="w-full sm:w-auto bg-white/15 backdrop-blur-md border border-white/40 text-white px-8 py-4 rounded-lg font-semibold tracking-wide hover:bg-white/25 transition-all duration-300 flex items-center justify-center gap-2 text-base">
+          <span class="material-symbols-outlined">king_bed</span>
+          <span>Ver Habitaciones & Tarifas</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-8 border-t border-white/15 text-xs md:text-sm font-medium text-white/90">
+        <div class="flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-amber-400 text-lg">star</span>
+          <span>4.9 / 5 Reseñas Reales</span>
+        </div>
+        <div class="flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-emerald-400 text-lg">wifi</span>
+          <span>WiFi Fibra 300 Mbps</span>
+        </div>
+        <div class="flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-sky-400 text-lg">local_taxi</span>
+          <span>A 7 min del Centro</span>
+        </div>
+        <div class="flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-orange-400 text-lg">support_agent</span>
+          <span>Recepción & Check-in 24h</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#cotizar" aria-label="Ir al formulario de cotización" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/80 hover:text-white transition-colors animate-bounce cursor-pointer">
+      <span class="material-symbols-outlined text-4xl">keyboard_double_arrow_down</span>
+    </a>
+  </header>
+
+  <!-- Interactive Multi-Step Concierge & Lead Form Section (#cotizar) -->
+  <section class="py-20 px-4 max-w-7xl mx-auto -mt-10 relative z-20" id="cotizar">
+    <div class="bg-surface-container-lowest dark:bg-zinc-800 rounded-2xl shadow-warm-lg border border-outline-variant/30 overflow-hidden reveal">
+      
+      <div class="bg-gradient-to-r from-primary via-primary-container to-secondary text-white p-8 md:p-10 text-center relative overflow-hidden">
+        <div class="absolute -right-10 -bottom-10 w-40 h-40 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+        <span class="inline-block text-xs font-semibold tracking-[0.2em] uppercase bg-white/20 px-4 py-1 rounded-full mb-3">
+          Concierge & Cotizador Inteligente Directo
+        </span>
+        <h2 class="font-display text-3xl md:text-4xl font-bold mb-3">Obtenga su Propuesta Personalizada</h2>
+        <p class="text-white/90 max-w-2xl mx-auto text-sm md:text-base font-light">
+          Cuéntenos los detalles de su viaje. Ajustamos la tarifa, amenities y beneficios exclusivos según su necesidad exacta.
+        </p>
+
+        <div class="flex justify-between max-w-2xl mx-auto mt-8 relative">
+          <div class="absolute top-1/2 left-0 w-full h-0.5 bg-white/30 -translate-y-1/2 z-0"></div>
+          <div id="progressBar" class="absolute top-1/2 left-0 h-0.5 bg-amber-400 -translate-y-1/2 z-0 transition-all duration-500 w-[0%]"></div>
+
+          <div class="step-dot z-10 w-9 h-9 rounded-full bg-primary border-2 border-white flex items-center justify-center font-bold text-xs shadow-md text-white transition-all duration-300 step-active" data-step="1">1</div>
+          <div class="step-dot z-10 w-9 h-9 rounded-full bg-primary-container border-2 border-white/50 flex items-center justify-center font-bold text-xs shadow-md text-white/80 transition-all duration-300" data-step="2">2</div>
+          <div class="step-dot z-10 w-9 h-9 rounded-full bg-primary-container border-2 border-white/50 flex items-center justify-center font-bold text-xs shadow-md text-white/80 transition-all duration-300" data-step="3">3</div>
+          <div class="step-dot z-10 w-9 h-9 rounded-full bg-primary-container border-2 border-white/50 flex items-center justify-center font-bold text-xs shadow-md text-white/80 transition-all duration-300" data-step="4">4</div>
+        </div>
+
+        <div class="flex justify-between max-w-2xl mx-auto mt-2 text-[11px] md:text-xs text-white/80 font-medium px-1">
+          <span>Tipo de Viaje</span>
+          <span>Fechas & Ocupación</span>
+          <span>Servicios</span>
+          <span>Contacto</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 p-6 md:p-10">
+        
+        <div class="lg:col-span-2">
+          <form id="conciergeForm" onsubmit="event.preventDefault();">
+
+            <!-- STEP 1: Tipo de Viaje -->
+            <div id="step-1" class="step-content space-y-6">
+              <div>
+                <h3 class="font-display text-2xl font-bold text-on-surface dark:text-white mb-2">1. ¿Cuál es el motivo principal de su visita a Cartagena?</h3>
+                <p class="text-sm text-on-surface-variant dark:text-gray-400">Seleccione la opción para adaptar nuestras recomendaciones y atención.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="trip-card cursor-pointer p-5 border-2 border-outline-variant/30 rounded-xl hover:border-primary transition-all flex flex-col justify-between group bg-surface-container-low dark:bg-zinc-900/60 active:scale-[0.98]">
+                  <input type="radio" name="trip_type" value="Corporativo / Negocios" class="sr-only" checked>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">business_center</span>
+                    <span class="radio-check w-5 h-5 rounded-full border-2 border-primary bg-primary flex items-center justify-center text-white text-xs">✓</span>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-base text-on-surface dark:text-white mb-1">Viaje Corporativo / Puerto</h4>
+                    <p class="text-xs text-on-surface-variant dark:text-gray-400">Trabajo, puerto de Cartagena, tranquilidad, WiFi fibra de alta velocidad y escritorio ergonométrico.</p>
+                  </div>
+                </label>
+
+                <label class="trip-card cursor-pointer p-5 border-2 border-outline-variant/30 rounded-xl hover:border-primary transition-all flex flex-col justify-between group bg-surface-container-low dark:bg-zinc-900/60 active:scale-[0.98]">
+                  <input type="radio" name="trip_type" value="Turismo Vacacional" class="sr-only">
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="material-symbols-outlined text-secondary text-3xl group-hover:scale-110 transition-transform">beach_access</span>
+                    <span class="radio-check w-5 h-5 rounded-full border-2 border-outline-variant flex items-center justify-center text-white text-xs"></span>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-base text-on-surface dark:text-white mb-1">Turismo & Vacaciones</h4>
+                    <p class="text-xs text-on-surface-variant dark:text-gray-400">Descanso en familia o amigos, terraza atardecer, cercanía al centro histórico sin ruido nocturno.</p>
+                  </div>
+                </label>
+
+                <label class="trip-card cursor-pointer p-5 border-2 border-outline-variant/30 rounded-xl hover:border-primary transition-all flex flex-col justify-between group bg-surface-container-low dark:bg-zinc-900/60 active:scale-[0.98]">
+                  <input type="radio" name="trip_type" value="Escapada Romántica" class="sr-only">
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="material-symbols-outlined text-rose-600 text-3xl group-hover:scale-110 transition-transform">favorite</span>
+                    <span class="radio-check w-5 h-5 rounded-full border-2 border-outline-variant flex items-center justify-center text-white text-xs"></span>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-base text-on-surface dark:text-white mb-1">Escapada en Pareja</h4>
+                    <p class="text-xs text-on-surface-variant dark:text-gray-400">Ambiente íntimo, decoración especial opcional, privacidad y trato preferencial.</p>
+                  </div>
+                </label>
+
+                <label class="trip-card cursor-pointer p-5 border-2 border-outline-variant/30 rounded-xl hover:border-primary transition-all flex flex-col justify-between group bg-surface-container-low dark:bg-zinc-900/60 active:scale-[0.98]">
+                  <input type="radio" name="trip_type" value="Grupo / Evento" class="sr-only">
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="material-symbols-outlined text-tertiary text-3xl group-hover:scale-110 transition-transform">groups</span>
+                    <span class="radio-check w-5 h-5 rounded-full border-2 border-outline-variant flex items-center justify-center text-white text-xs"></span>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-base text-on-surface dark:text-white mb-1">Grupos o Delegación</h4>
+                    <p class="text-xs text-on-surface-variant dark:text-gray-400">Reserva de múltiples habitaciones, tarifario corporativo preferencial y factura institucional.</p>
+                  </div>
+                </label>
+              </div>
+
+              <div class="pt-4 flex justify-end">
+                <button type="button" onclick="nextStep(2)" class="bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-container transition-all flex items-center gap-2 shadow-warm">
+                  <span>Siguiente: Fechas & Ocupación</span>
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 2: Fechas & Ocupación -->
+            <div id="step-2" class="step-content hidden space-y-6">
+              <div>
+                <h3 class="font-display text-2xl font-bold text-on-surface dark:text-white mb-2">2. Fechas estimadas y acompañantes</h3>
+                <p class="text-sm text-on-surface-variant dark:text-gray-400">Indíquenos cuándo planea alojarse y el tipo de acomodación sugerida.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant dark:text-gray-300 mb-2">Fecha de Check-in</label>
+                  <input type="date" id="checkin_date" name="checkin_date" class="w-full rounded-lg border-outline-variant/40 bg-surface dark:bg-zinc-900 p-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary">
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant dark:text-gray-300 mb-2">Fecha de Check-out</label>
+                  <input type="date" id="checkout_date" name="checkout_date" class="w-full rounded-lg border-outline-variant/40 bg-surface dark:bg-zinc-900 p-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant dark:text-gray-300 mb-2">Número de Huéspedes</label>
+                  <select id="guest_count" name="guest_count" class="w-full rounded-lg border-outline-variant/40 bg-surface dark:bg-zinc-900 p-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary">
+                    <option value="1 Huésped (Individual)">1 Huésped (Individual)</option>
+                    <option value="2 Huéspedes (Pareja / Doble)" selected>2 Huéspedes (Pareja / Doble)</option>
+                    <option value="3 Huéspedes (Triple)">3 Huéspedes (Triple)</option>
+                    <option value="4+ Huéspedes (Familiar / Grupo)">4+ Huéspedes (Familiar / Grupo)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant dark:text-gray-300 mb-2">Preferencia de Habitación</label>
+                  <select id="room_preference" name="room_preference" class="w-full rounded-lg border-outline-variant/40 bg-surface dark:bg-zinc-900 p-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary">
+                    <option value="Cualquiera recomendada">Permitir que el concierge recomiende</option>
+                    <option value="Doble Estándar ($180.000 COP/noche)">Doble Estándar ($180.000 COP/noche)</option>
+                    <option value="Doble con A/C ($210.000 COP/noche)">Doble con A/C ($210.000 COP/noche)</option>
+                    <option value="Suite Caribeña ($280.000 COP/noche)">Suite Caribeña ($280.000 COP/noche)</option>
+                    <option value="Habitación Corporativa ($195.000 COP/noche)">Habitación Corporativa ($195.000 COP/noche)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="pt-4 flex justify-between">
+                <button type="button" onclick="prevStep(1)" class="px-6 py-3 rounded-lg border border-outline-variant text-on-surface font-semibold hover:bg-surface-container transition-all">
+                  Volver
+                </button>
+                <button type="button" onclick="nextStep(3)" class="bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-container transition-all flex items-center gap-2 shadow-warm">
+                  <span>Siguiente: Servicios Requeridos</span>
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 3: Requerimientos Especiales -->
+            <div id="step-3" class="step-content hidden space-y-6">
+              <div>
+                <h3 class="font-display text-2xl font-bold text-on-surface dark:text-white mb-2">3. ¿Qué servicios adicionales necesita para su estadía?</h3>
+                <p class="text-sm text-on-surface-variant dark:text-gray-400">Marque las opciones de interés para incluirlas en su oferta personalizada.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <label class="flex items-center gap-3 p-3.5 border border-outline-variant/30 rounded-lg hover:border-primary cursor-pointer bg-surface-container-low dark:bg-zinc-900/60">
+                  <input type="checkbox" name="services" value="WiFi Fibra Óptica 300M" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+                  <span class="text-sm font-medium text-on-surface dark:text-gray-200">WiFi Fibra 300 Mbps (Para Zoom/Work)</span>
+                </label>
+
+                <label class="flex items-center gap-3 p-3.5 border border-outline-variant/30 rounded-lg hover:border-primary cursor-pointer bg-surface-container-low dark:bg-zinc-900/60">
+                  <input type="checkbox" name="services" value="Traslado Aeropuerto" class="rounded border-outline-variant text-primary focus:ring-primary">
+                  <span class="text-sm font-medium text-on-surface dark:text-gray-200">Servicio de Traslado Aeropuerto</span>
+                </label>
+
+                <label class="flex items-center gap-3 p-3.5 border border-outline-variant/30 rounded-lg hover:border-primary cursor-pointer bg-surface-container-low dark:bg-zinc-900/60">
+                  <input type="checkbox" name="services" value="Desayuno Caribeño" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+                  <span class="text-sm font-medium text-on-surface dark:text-gray-200">Desayuno Caribeño Tradicional</span>
+                </label>
+
+                <label class="flex items-center gap-3 p-3.5 border border-outline-variant/30 rounded-lg hover:border-primary cursor-pointer bg-surface-container-low dark:bg-zinc-900/60">
+                  <input type="checkbox" name="services" value="Check-in Exprés / Anticipado" class="rounded border-outline-variant text-primary focus:ring-primary">
+                  <span class="text-sm font-medium text-on-surface dark:text-gray-200">Check-in Prioritario / Exprés</span>
+                </label>
+
+                <label class="flex items-center gap-3 p-3.5 border border-outline-variant/30 rounded-lg hover:border-primary cursor-pointer bg-surface-container-low dark:bg-zinc-900/60">
+                  <input type="checkbox" name="services" value="Parqueadero Privado" class="rounded border-outline-variant text-primary focus:ring-primary">
+                  <span class="text-sm font-medium text-on-surface dark:text-gray-200">Reserva de Parqueadero Privado</span>
+                </label>
+
+                <label class="flex items-center gap-3 p-3.5 border border-outline-variant/30 rounded-lg hover:border-primary cursor-pointer bg-surface-container-low dark:bg-zinc-900/60">
+                  <input type="checkbox" name="services" value="Facturación Electrónica" class="rounded border-outline-variant text-primary focus:ring-primary">
+                  <span class="text-sm font-medium text-on-surface dark:text-gray-200">Facturación Electrónica (Empresas)</span>
+                </label>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant dark:text-gray-300 mb-2">Comentarios o Solicitudes Especiales (Opcional)</label>
+                <textarea id="special_notes" rows="2" placeholder="Ej: Piso alto, cama matrimonial, horario de llegada nocturno..." class="w-full rounded-lg border-outline-variant/40 bg-surface dark:bg-zinc-900 p-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary"></textarea>
+              </div>
+
+              <div class="pt-4 flex justify-between">
+                <button type="button" onclick="prevStep(2)" class="px-6 py-3 rounded-lg border border-outline-variant text-on-surface font-semibold hover:bg-surface-container transition-all">
+                  Volver
+                </button>
+                <button type="button" onclick="nextStep(4)" class="bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-container transition-all flex items-center gap-2 shadow-warm">
+                  <span>Siguiente: Datos de Contacto</span>
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 4: Confirmación & Datos de Contacto -->
+            <div id="step-4" class="step-content hidden space-y-6">
+              <div>
+                <h3 class="font-display text-2xl font-bold text-on-surface dark:text-white mb-2">4. ¿A dónde le enviamos su cotización sin compromiso?</h3>
+                <p class="text-sm text-on-surface-variant dark:text-gray-400">Le responderemos en menos de 15 minutos con disponibilidad confirmada y mejor tarifa ajustada.</p>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant dark:text-gray-300 mb-1">Nombre Completo *</label>
+                  <input type="text" id="lead_name" required placeholder="Ej: Carlos Mendoza" class="w-full rounded-lg border-outline-variant/40 bg-surface dark:bg-zinc-900 p-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant dark:text-gray-300 mb-1">Correo Electrónico *</label>
+                    <input type="email" id="lead_email" required placeholder="carlos@empresa.com" class="w-full rounded-lg border-outline-variant/40 bg-surface dark:bg-zinc-900 p-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary">
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant dark:text-gray-300 mb-1">Teléfono / WhatsApp *</label>
+                    <input type="tel" id="lead_phone" required placeholder="+57 300 000 0000" class="w-full rounded-lg border-outline-variant/40 bg-surface dark:bg-zinc-900 p-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary">
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-amber-500/10 border border-amber-500/30 p-4 rounded-xl flex items-start gap-3">
+                <span class="material-symbols-outlined text-amber-600 text-xl flex-shrink-0 mt-0.5">verified_user</span>
+                <p class="text-xs text-amber-900 dark:text-amber-200">
+                  <strong>Garantía de Privacidad Neos Hotel:</strong> Sus datos solo serán usados para enviarle la propuesta solicitada. No enviamos spam ni compartimos su información.
+                </p>
+              </div>
+
+              <div class="pt-4 flex justify-between items-center">
+                <button type="button" onclick="prevStep(3)" class="px-6 py-3 rounded-lg border border-outline-variant text-on-surface font-semibold hover:bg-surface-container transition-all">
+                  Volver
+                </button>
+                <button type="button" onclick="submitConciergeForm()" class="bg-primary text-white px-8 py-4 rounded-lg font-bold text-base hover:bg-primary-container transition-all flex items-center gap-3 shadow-warm-lg active:scale-95">
+                  <span class="material-symbols-outlined">send</span>
+                  <span>Solicitar Mi Cotización Exclusiva</span>
+                </button>
+              </div>
+            </div>
+
+          </form>
+        </div>
+
+        <div class="lg:col-span-1 bg-surface-container-low dark:bg-zinc-900/90 p-6 rounded-xl border border-outline-variant/20 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-4 border-b border-outline-variant/20 mb-4">
+              <h4 class="font-display font-bold text-base text-on-surface dark:text-white flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-xl">receipt_long</span>
+                Resumen de Solicitud
+              </h4>
+              <span class="text-[10px] bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-semibold px-2 py-0.5 rounded">Respuesta < 15 min</span>
+            </div>
+
+            <dl class="space-y-3 text-xs">
+              <div>
+                <dt class="text-on-surface-variant dark:text-gray-400 font-medium">Motivo de Estadía:</dt>
+                <dd id="summaryTrip" class="font-semibold text-on-surface dark:text-white text-sm">Corporativo / Negocios</dd>
+              </div>
+
+              <div>
+                <dt class="text-on-surface-variant dark:text-gray-400 font-medium">Huéspedes y Habitación:</dt>
+                <dd id="summaryRoom" class="font-semibold text-on-surface dark:text-white text-sm">2 Huéspedes • Cualquier recomendada</dd>
+              </div>
+
+              <div>
+                <dt class="text-on-surface-variant dark:text-gray-400 font-medium">Fechas Estimadas:</dt>
+                <dd id="summaryDates" class="font-semibold text-on-surface dark:text-white text-sm">Por definir</dd>
+              </div>
+
+              <div>
+                <dt class="text-on-surface-variant dark:text-gray-400 font-medium">Beneficios Incluidos:</dt>
+                <dd id="summaryPerks" class="flex flex-wrap gap-1 mt-1">
+                  <span class="bg-surface dark:bg-zinc-800 border border-outline-variant/30 px-2 py-0.5 rounded text-[10px]">Mejor Tarifa Directa</span>
+                  <span class="bg-surface dark:bg-zinc-800 border border-outline-variant/30 px-2 py-0.5 rounded text-[10px]">WiFi 300M</span>
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="mt-8 pt-4 border-t border-outline-variant/20 text-center space-y-3">
+            <div class="text-xs text-on-surface-variant dark:text-gray-400">
+              ¿Prefiere atención inmediata por chat?
+            </div>
+            <a href="https://wa.me/573053263782?text=Hola%20Neos%20Hotel,%20quisiera%20cotizar%20una%20estad%C3%ADa%20en%20Manga" target="_blank" class="w-full bg-[#25D366] hover:bg-[#20bd5a] text-white py-2.5 px-4 rounded-lg text-xs font-bold flex items-center justify-center gap-2 shadow-sm transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.522-2.961-2.638-.087-.117-.708-.941-.708-1.794s.437-1.273.593-1.441c.155-.169.339-.211.452-.211.113 0 .226.001.325.006.102.005.242-.039.379.297.141.344.482 1.171.523 1.256.041.085.069.184.013.297-.056.113-.085.184-.169.282-.085.099-.177.22-.254.296-.088.087-.179.182-.077.358.102.176.452.747.969 1.207.667.595 1.229.779 1.405.864.176.085.282.071.387-.05.105-.12.452-.523.571-.705.119-.182.239-.153.402-.093.163.06 1.033.487 1.21.574.177.087.296.13.339.202.042.071.042.413-.102.818zM12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm0 22c-5.514 0-10-4.486-10-10s4.486-10 10-10 10 4.486 10 10-4.486 10-10 10z"/></svg>
+              <span>Hablar con Concierge por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Nuestras Habitaciones Section (#habitaciones) -->
+  <section class="py-20 px-4 max-w-7xl mx-auto" id="habitaciones">
+    <div class="text-center mb-12 reveal">
+      <span class="font-semibold text-xs text-secondary uppercase tracking-[0.25em] block mb-2">Exclusividad & Confort Superior</span>
+      <h2 class="font-display text-3xl md:text-5xl font-bold text-on-surface dark:text-white">Nuestras Habitaciones</h2>
+      <p class="mt-4 text-on-surface-variant dark:text-gray-400 max-w-xl mx-auto text-sm md:text-base">
+        Diseñadas minuciosamente para ofrecer un descanso silencioso, climatización óptima y espacios ergonómicos.
+      </p>
+      <div class="w-16 h-1 bg-primary mx-auto mt-6 rounded-full"></div>
+    </div>
+
+    <div class="flex justify-center flex-wrap gap-2 mb-10 reveal">
+      <button onclick="filterRooms('all')" class="room-tab active px-5 py-2 rounded-full text-xs font-semibold bg-primary text-white transition-all shadow-sm">
+        Todas las Opciones
+      </button>
+      <button onclick="filterRooms('corporativo')" class="room-tab px-5 py-2 rounded-full text-xs font-semibold bg-surface-container text-on-surface-variant dark:bg-zinc-800 dark:text-gray-300 hover:bg-primary/20 transition-all">
+        Corporativas & Trabajo
+      </button>
+      <button onclick="filterRooms('vacacional')" class="room-tab px-5 py-2 rounded-full text-xs font-semibold bg-surface-container text-on-surface-variant dark:bg-zinc-800 dark:text-gray-300 hover:bg-primary/20 transition-all">
+        Vacacionales & Pareja
+      </button>
+      <button onclick="filterRooms('suite')" class="room-tab px-5 py-2 rounded-full text-xs font-semibold bg-surface-container text-on-surface-variant dark:bg-zinc-800 dark:text-gray-300 hover:bg-primary/20 transition-all">
+        Suites de Lujo
+      </button>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <!-- Room 1 -->
+      <div class="room-card group bg-surface-container-lowest dark:bg-zinc-800 rounded-xl overflow-hidden shadow-md hover:shadow-warm-lg transition-all duration-300 border border-outline-variant/20 reveal" data-category="vacacional">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSGcFmYmXymY5DPC3xu6GUMKntkDGZ8VHMDqR-cd2z4Aorm5grUgxl2ulmv5jqC-OUQFEN57hU4OHqzudy22lm8IwD1H2oEwsYM0wYVxYYfnyxhNLdq-9leq1CHJ2lZMZuv4VAjObtdoEXV4xnxsoqT5_k_ktrlh1DF1g50Wwz4hhWqGckYwS4WMt9_9MdyW56553yqwh9aUbIYkuEugtUKNVuIslUSBMz7YM1kgK_2aBqSloEzOqP3EDTL_V0kVjMNAzi2pjQgA" alt="Doble Estándar Neos Hotel Cartagena" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          <span class="absolute top-4 left-4 bg-primary text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Recomendada Estándar</span>
+          <span class="absolute bottom-4 right-4 bg-black/70 backdrop-blur-md text-amber-300 font-display font-bold text-lg px-4 py-1 rounded-lg">$180.000 COP <span class="text-xs text-white/80 font-sans font-normal">/ noche</span></span>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="font-display text-xl font-bold text-on-surface dark:text-white">Doble Estándar</h3>
+            <span class="text-xs text-on-surface-variant font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm">square_foot</span> 22 m²</span>
+          </div>
+          <p class="text-sm text-on-surface-variant dark:text-gray-300 mb-4 leading-relaxed">Confort y elegancia para su descanso en un ambiente cálido, aislado del ruido exterior.</p>
+
+          <div class="flex flex-wrap gap-2 mb-6 text-xs">
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">1 Cama Queen / 2 Dobles</span>
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">A/C Silencioso</span>
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">TV Smart 43"</span>
+          </div>
+
+          <div class="flex items-center gap-3 pt-4 border-t border-outline-variant/20">
+            <button onclick="openRoomModal('Doble Estándar', '$180.000 COP', 'Confort y elegancia para su descanso en un ambiente cálido.', ['1 Cama Queen o 2 camas semidobles', 'Aire Acondicionado Split silencioso', 'Baño privado con ducha caliente', 'TV LED Smart 43 pulgadas', 'WiFi de alta velocidad', 'Caja de seguridad digital'], 'https://lh3.googleusercontent.com/aida-public/AB6AXuDSGcFmYmXymY5DPC3xu6GUMKntkDGZ8VHMDqR-cd2z4Aorm5grUgxl2ulmv5jqC-OUQFEN57hU4OHqzudy22lm8IwD1H2oEwsYM0wYVxYYfnyxhNLdq-9leq1CHJ2lZMZuv4VAjObtdoEXV4xnxsoqT5_k_ktrlh1DF1g50Wwz4hhWqGckYwS4WMt9_9MdyW56553yqwh9aUbIYkuEugtUKNVuIslUSBMz7YM1kgK_2aBqSloEzOqP3EDTL_V0kVjMNAzi2pjQgA')" class="flex-1 border border-outline-variant text-on-surface dark:text-white hover:bg-surface-container py-2.5 rounded-lg text-xs font-semibold transition-colors flex items-center justify-center gap-1">
+              <span class="material-symbols-outlined text-base">visibility</span>
+              <span>Vista Rápida</span>
+            </button>
+            <button onclick="selectRoomForQuote('Doble Estándar ($180.000 COP/noche)')" class="flex-1 bg-primary hover:bg-primary-container text-white py-2.5 rounded-lg text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1">
+              <span class="material-symbols-outlined text-base">edit_calendar</span>
+              <span>Cotizar Esta Habitación</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room 2 -->
+      <div class="room-card group bg-surface-container-lowest dark:bg-zinc-800 rounded-xl overflow-hidden shadow-md hover:shadow-warm-lg transition-all duration-300 border border-outline-variant/20 reveal" data-category="vacacional">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSGcFmYmXymY5DPC3xu6GUMKntkDGZ8VHMDqR-cd2z4Aorm5grUgxl2ulmv5jqC-OUQFEN57hU4OHqzudy22lm8IwD1H2oEwsYM0wYVxYYfnyxhNLdq-9leq1CHJ2lZMZuv4VAjObtdoEXV4xnxsoqT5_k_ktrlh1DF1g50Wwz4hhWqGckYwS4WMt9_9MdyW56553yqwh9aUbIYkuEugtUKNVuIslUSBMz7YM1kgK_2aBqSloEzOqP3EDTL_V0kVjMNAzi2pjQgA" alt="Doble con A/C Neos Hotel Cartagena" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          <span class="absolute top-4 left-4 bg-secondary text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Clima Ideal</span>
+          <span class="absolute bottom-4 right-4 bg-black/70 backdrop-blur-md text-amber-300 font-display font-bold text-lg px-4 py-1 rounded-lg">$210.000 COP <span class="text-xs text-white/80 font-sans font-normal">/ noche</span></span>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="font-display text-xl font-bold text-on-surface dark:text-white">Doble con A/C Premium</h3>
+            <span class="text-xs text-on-surface-variant font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm">square_foot</span> 25 m²</span>
+          </div>
+          <p class="text-sm text-on-surface-variant dark:text-gray-300 mb-4 leading-relaxed">Clima perfecto garantizado y amenities superiores para una estadía inigualable en el Caribe.</p>
+
+          <div class="flex flex-wrap gap-2 mb-6 text-xs">
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">Climatización Dual</span>
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">Minibar Incluido</span>
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">Escritorio</span>
+          </div>
+
+          <div class="flex items-center gap-3 pt-4 border-t border-outline-variant/20">
+            <button onclick="openRoomModal('Doble con A/C Premium', '$210.000 COP', 'Clima perfecto garantizado y amenities superiores para una estadía inigualable.', ['A/C de alta eficiencia frío instantáneo', 'Cama King Size ortopédica', 'Minibar refrigerado con bebidas', 'Piso alto con iluminación natural', 'Set de amenidades biodegradables'], 'https://lh3.googleusercontent.com/aida-public/AB6AXuDSGcFmYmXymY5DPC3xu6GUMKntkDGZ8VHMDqR-cd2z4Aorm5grUgxl2ulmv5jqC-OUQFEN57hU4OHqzudy22lm8IwD1H2oEwsYM0wYVxYYfnyxhNLdq-9leq1CHJ2lZMZuv4VAjObtdoEXV4xnxsoqT5_k_ktrlh1DF1g50Wwz4hhWqGckYwS4WMt9_9MdyW56553yqwh9aUbIYkuEugtUKNVuIslUSBMz7YM1kgK_2aBqSloEzOqP3EDTL_V0kVjMNAzi2pjQgA')" class="flex-1 border border-outline-variant text-on-surface dark:text-white hover:bg-surface-container py-2.5 rounded-lg text-xs font-semibold transition-colors flex items-center justify-center gap-1">
+              <span class="material-symbols-outlined text-base">visibility</span>
+              <span>Vista Rápida</span>
+            </button>
+            <button onclick="selectRoomForQuote('Doble con A/C ($210.000 COP/noche)')" class="flex-1 bg-primary hover:bg-primary-container text-white py-2.5 rounded-lg text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1">
+              <span class="material-symbols-outlined text-base">edit_calendar</span>
+              <span>Cotizar Esta Habitación</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room 3 -->
+      <div class="room-card group bg-surface-container-lowest dark:bg-zinc-800 rounded-xl overflow-hidden shadow-md hover:shadow-warm-lg transition-all duration-300 border border-outline-variant/20 reveal" data-category="suite">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI0UBpSQStUTVKKduH2eo-oHcQWosT4zpuXu3ib66VfkVYiBdrsYOBbYHx00mn0fmtwv2U5YzzqhCzwSWDg20SZPV7lRJbqreyvTCuOSOcmNlS_pFpcqQBldxoCCqH4pLtJ3WNWbgNYOriVYOm5THFa255hCjBAHG7Jg6G3lNZe03_DziBc901H_NQO7ER9T_Kupr_Z61gyh1t2GFc7exsvPf3vvXQo799CHdT-JfrOmUeANeRMIBcmgfpMutb_QHBm56d3GTCtQ" alt="Suite Caribeña Neos Hotel Cartagena" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          <span class="absolute top-4 left-4 bg-amber-600 text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Máximo Lujo</span>
+          <span class="absolute bottom-4 right-4 bg-black/70 backdrop-blur-md text-amber-300 font-display font-bold text-lg px-4 py-1 rounded-lg">$280.000 COP <span class="text-xs text-white/80 font-sans font-normal">/ noche</span></span>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="font-display text-xl font-bold text-on-surface dark:text-white">Suite Caribeña con Vista</h3>
+            <span class="text-xs text-on-surface-variant font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm">square_foot</span> 40 m²</span>
+          </div>
+          <p class="text-sm text-on-surface-variant dark:text-gray-300 mb-4 leading-relaxed">Amplio espacio con sala de estar, decoración boutique y vistas panorámicas de Cartagena.</p>
+
+          <div class="flex flex-wrap gap-2 mb-6 text-xs">
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">Cama King Size</span>
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">Sala de Estar</span>
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">Cafetera Espresso</span>
+          </div>
+
+          <div class="flex items-center gap-3 pt-4 border-t border-outline-variant/20">
+            <button onclick="openRoomModal('Suite Caribeña con Vista', '$280.000 COP', 'Amplio espacio con diseño caribeño vanguardista y vistas espectaculares a la ciudad.', ['Superficie amplia de 40 m2 con recibidor', 'Cama King Size con lencería de algodón egipcio', 'Smart TV 55 pulgadas con streaming', 'Cafetera cápsulas y amenidades de baño luxury', 'Vista panorámica al atardecer de Manga'], 'https://lh3.googleusercontent.com/aida-public/AB6AXuDI0UBpSQStUTVKKduH2eo-oHcQWosT4zpuXu3ib66VfkVYiBdrsYOBbYHx00mn0fmtwv2U5YzzqhCzwSWDg20SZPV7lRJbqreyvTCuOSOcmNlS_pFpcqQBldxoCCqH4pLtJ3WNWbgNYOriVYOm5THFa255hCjBAHG7Jg6G3lNZe03_DziBc901H_NQO7ER9T_Kupr_Z61gyh1t2GFc7exsvPf3vvXQo799CHdT-JfrOmUeANeRMIBcmgfpMutb_QHBm56d3GTCtQ')" class="flex-1 border border-outline-variant text-on-surface dark:text-white hover:bg-surface-container py-2.5 rounded-lg text-xs font-semibold transition-colors flex items-center justify-center gap-1">
+              <span class="material-symbols-outlined text-base">visibility</span>
+              <span>Vista Rápida</span>
+            </button>
+            <button onclick="selectRoomForQuote('Suite Caribeña ($280.000 COP/noche)')" class="flex-1 bg-primary hover:bg-primary-container text-white py-2.5 rounded-lg text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1">
+              <span class="material-symbols-outlined text-base">edit_calendar</span>
+              <span>Cotizar Esta Habitación</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room 4 -->
+      <div class="room-card group bg-surface-container-lowest dark:bg-zinc-800 rounded-xl overflow-hidden shadow-md hover:shadow-warm-lg transition-all duration-300 border border-outline-variant/20 reveal" data-category="corporativo">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSGcFmYmXymY5DPC3xu6GUMKntkDGZ8VHMDqR-cd2z4Aorm5grUgxl2ulmv5jqC-OUQFEN57hU4OHqzudy22lm8IwD1H2oEwsYM0wYVxYYfnyxhNLdq-9leq1CHJ2lZMZuv4VAjObtdoEXV4xnxsoqT5_k_ktrlh1DF1g50Wwz4hhWqGckYwS4WMt9_9MdyW56553yqwh9aUbIYkuEugtUKNVuIslUSBMz7YM1kgK_2aBqSloEzOqP3EDTL_V0kVjMNAzi2pjQgA" alt="Habitación Corporativa Neos Hotel Cartagena" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          <span class="absolute top-4 left-4 bg-tertiary text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Productividad & Business</span>
+          <span class="absolute bottom-4 right-4 bg-black/70 backdrop-blur-md text-amber-300 font-display font-bold text-lg px-4 py-1 rounded-lg">$195.000 COP <span class="text-xs text-white/80 font-sans font-normal">/ noche</span></span>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="font-display text-xl font-bold text-on-surface dark:text-white">Habitación Corporativa High-Tech</h3>
+            <span class="text-xs text-on-surface-variant font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm">square_foot</span> 24 m²</span>
+          </div>
+          <p class="text-sm text-on-surface-variant dark:text-gray-300 mb-4 leading-relaxed">Escritorio ergonómico amplio, conectividad directa de fibra óptica y aislamiento acustico absoluto.</p>
+
+          <div class="flex flex-wrap gap-2 mb-6 text-xs">
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">WiFi Dedicado 300M</span>
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">Silla Ergonómica</span>
+            <span class="bg-surface-container dark:bg-zinc-700/60 px-2.5 py-1 rounded font-medium">Check-in Exprés</span>
+          </div>
+
+          <div class="flex items-center gap-3 pt-4 border-t border-outline-variant/20">
+            <button onclick="openRoomModal('Habitación Corporativa High-Tech', '$195.000 COP', 'Optimizada para máxima productividad durante sus días de negocios en el puerto.', ['Escritorio de trabajo con conectores internacionales', 'Red WiFi independiente prioritaria', 'Iluminación cálida de trabajo regulable', 'Servicio de café en habitación sin costo', 'Silencio absoluto garantizado'], 'https://lh3.googleusercontent.com/aida-public/AB6AXuDSGcFmYmXymY5DPC3xu6GUMKntkDGZ8VHMDqR-cd2z4Aorm5grUgxl2ulmv5jqC-OUQFEN57hU4OHqzudy22lm8IwD1H2oEwsYM0wYVxYYfnyxhNLdq-9leq1CHJ2lZMZuv4VAjObtdoEXV4xnxsoqT5_k_ktrlh1DF1g50Wwz4hhWqGckYwS4WMt9_9MdyW56553yqwh9aUbIYkuEugtUKNVuIslUSBMz7YM1kgK_2aBqSloEzOqP3EDTL_V0kVjMNAzi2pjQgA')" class="flex-1 border border-outline-variant text-on-surface dark:text-white hover:bg-surface-container py-2.5 rounded-lg text-xs font-semibold transition-colors flex items-center justify-center gap-1">
+              <span class="material-symbols-outlined text-base">visibility</span>
+              <span>Vista Rápida</span>
+            </button>
+            <button onclick="selectRoomForQuote('Habitación Corporativa ($195.000 COP/noche)')" class="flex-1 bg-primary hover:bg-primary-container text-white py-2.5 rounded-lg text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1">
+              <span class="material-symbols-outlined text-base">edit_calendar</span>
+              <span>Cotizar Esta Habitación</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Servicios & Amenidades Section (#servicios) -->
+  <section class="py-20 bg-surface-container dark:bg-zinc-800/80 transition-colors" id="servicios">
+    <div class="px-4 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+        
+        <div class="lg:col-span-1 reveal">
+          <span class="font-semibold text-xs text-secondary uppercase tracking-[0.2em] block mb-2">Comodidad Absoluta</span>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-on-surface dark:text-white leading-tight mb-4">
+            Servicios & Amenidades Premium
+          </h2>
+          <p class="text-sm md:text-base text-on-surface-variant dark:text-gray-300 leading-relaxed mb-6">
+            Diseñamos cada detalle para que su única preocupación sea disfrutar de la brisa caribeña y del éxito de sus reuniones.
+          </p>
+
+          <div class="inline-flex items-center gap-3 px-4 py-2 bg-white dark:bg-zinc-900 border border-outline-variant/30 rounded-full shadow-sm">
+            <span class="material-symbols-outlined text-amber-500 fill">verified</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-on-surface dark:text-gray-200">Servicio Certificado de Excelencia</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 grid grid-cols-2 sm:grid-cols-4 gap-4 reveal">
+          
+          <div class="p-5 bg-white dark:bg-zinc-900 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-warm transition-all duration-300 group text-center">
+            <span class="material-symbols-outlined text-primary text-4xl mb-2 group-hover:scale-110 transition-transform">wifi</span>
+            <h4 class="font-bold text-sm text-on-surface dark:text-white mb-1">WiFi de Fibra Gratis</h4>
+            <p class="text-[11px] text-on-surface-variant dark:text-gray-400">300 Mbps simétricos</p>
+          </div>
+
+          <div class="p-5 bg-white dark:bg-zinc-900 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-warm transition-all duration-300 group text-center">
+            <span class="material-symbols-outlined text-primary text-4xl mb-2 group-hover:scale-110 transition-transform">deck</span>
+            <h4 class="font-bold text-sm text-on-surface dark:text-white mb-1">Terraza Solárium</h4>
+            <p class="text-[11px] text-on-surface-variant dark:text-gray-400">Vistas panorámicas</p>
+          </div>
+
+          <div class="p-5 bg-white dark:bg-zinc-900 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-warm transition-all duration-300 group text-center">
+            <span class="material-symbols-outlined text-primary text-4xl mb-2 group-hover:scale-110 transition-transform">restaurant</span>
+            <h4 class="font-bold text-sm text-on-surface dark:text-white mb-1">Gastronomía Caribeña</h4>
+            <p class="text-[11px] text-on-surface-variant dark:text-gray-400">Desayunos típicos</p>
+          </div>
+
+          <div class="p-5 bg-white dark:bg-zinc-900 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-warm transition-all duration-300 group text-center">
+            <span class="material-symbols-outlined text-primary text-4xl mb-2 group-hover:scale-110 transition-transform">coffee</span>
+            <h4 class="font-bold text-sm text-on-surface dark:text-white mb-1">Estación de Café</h4>
+            <p class="text-[11px] text-on-surface-variant dark:text-gray-400">Café de origen premium</p>
+          </div>
+
+          <div class="p-5 bg-white dark:bg-zinc-900 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-warm transition-all duration-300 group text-center">
+            <span class="material-symbols-outlined text-primary text-4xl mb-2 group-hover:scale-110 transition-transform">spa</span>
+            <h4 class="font-bold text-sm text-on-surface dark:text-white mb-1">Masajes Relajantes</h4>
+            <p class="text-[11px] text-on-surface-variant dark:text-gray-400">Bajo solicitud previa</p>
+          </div>
+
+          <div class="p-5 bg-white dark:bg-zinc-900 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-warm transition-all duration-300 group text-center">
+            <span class="material-symbols-outlined text-primary text-4xl mb-2 group-hover:scale-110 transition-transform">support_agent</span>
+            <h4 class="font-bold text-sm text-on-surface dark:text-white mb-1">Recepción 24 Horas</h4>
+            <p class="text-[11px] text-on-surface-variant dark:text-gray-400">Atención bilingüe</p>
+          </div>
+
+          <div class="p-5 bg-white dark:bg-zinc-900 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-warm transition-all duration-300 group text-center">
+            <span class="material-symbols-outlined text-primary text-4xl mb-2 group-hover:scale-110 transition-transform">directions_car</span>
+            <h4 class="font-bold text-sm text-on-surface dark:text-white mb-1">Parqueadero Privado</h4>
+            <p class="text-[11px] text-on-surface-variant dark:text-gray-400">Seguridad 24/7</p>
+          </div>
+
+          <div class="p-5 bg-white dark:bg-zinc-900 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-warm transition-all duration-300 group text-center">
+            <span class="material-symbols-outlined text-primary text-4xl mb-2 group-hover:scale-110 transition-transform">timer</span>
+            <h4 class="font-bold text-sm text-on-surface dark:text-white mb-1">Check-in Exprés</h4>
+            <p class="text-[11px] text-on-surface-variant dark:text-gray-400">Sin filas innecesarias</p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Destino Manga: Ubicación & Entorno (#ubicacion) -->
+  <section class="py-20 px-4 max-w-7xl mx-auto" id="ubicacion">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      
+      <div class="relative reveal">
+        <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/30 aspect-[4/3]">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMDftoR_KRYEzwdtrodXqGtxjkIOaHDtQtAscMZeYVH6e7m1orUZdiKNLIYgRXFcUloMglb7fV9IlshOAoQxIGVZO2Sinur280exh-bjoB1dXECv8yXY-Uy_z18KRsvFX6IXYT6xHs7gvg8jItJQvYFC-4B4i7XG-JaUXFueTthL0-4RYD-q3JfUPpqbtz9MhZxOzY8Nx0YtI9vhX5FcrUYoaBWUTZ7Cm2pn_J6UXLvvO8a5kP4K_j5GOlcQlonlVKD8QdM50K7w" alt="Barrio Manga Cartagena Neos Hotel" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+          <div class="absolute bottom-6 left-6 right-6 text-white">
+            <span class="text-xs uppercase tracking-widest font-semibold text-amber-300">Barrio Residencial & Seguro</span>
+            <h3 class="font-display text-2xl font-bold">Manga, Cartagena de Indias</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <span class="font-semibold text-xs text-secondary uppercase tracking-[0.25em] block mb-2">Destino Manga</span>
+        <h2 class="font-display text-3xl md:text-5xl font-bold text-on-surface dark:text-white mb-6">
+          Ubicación Estratégica & Entorno Seguro
+        </h2>
+        <p class="text-sm md:text-base text-on-surface-variant dark:text-gray-300 leading-relaxed mb-8">
+          Ubicados en el idílico barrio de Manga, Neos Hotel combina la paz de un sector residencial tradicional de Cartagena con la cercanía exacta a los puntos neurálgicos de la ciudad. Evite los molestos ruidos del centro histórico mientras permanece a solo minutos de distancia.
+        </p>
+
+        <ul class="space-y-6">
+          <li class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-secondary/15 flex items-center justify-center flex-shrink-0 text-secondary">
+              <span class="material-symbols-outlined text-2xl">history_edu</span>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-on-surface dark:text-white">Centro Histórico & Torre del Reloj</h4>
+              <p class="text-xs md:text-sm text-on-surface-variant dark:text-gray-400 mt-1">A tan solo 7 minutos en taxi o transporte privado. Explore la magia colonial y regrese a descansar sin el bullicio nocturno.</p>
+            </div>
+          </li>
+
+          <li class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-secondary/15 flex items-center justify-center flex-shrink-0 text-secondary">
+              <span class="material-symbols-outlined text-2xl">dock</span>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-on-surface dark:text-white">Sociedad Portuaria de Cartagena</h4>
+              <p class="text-xs md:text-sm text-on-surface-variant dark:text-gray-400 mt-1">A pasos de las principales instalaciones portuarias e industriales. Ideal para ejecutivos y profesionales navieros.</p>
+            </div>
+          </li>
+
+          <li class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-secondary/15 flex items-center justify-center flex-shrink-0 text-secondary">
+              <span class="material-symbols-outlined text-2xl">flight</span>
+            </div>
+            <div>
+              <h4 class="font-bold text-base text-on-surface dark:text-white">Aeropuerto Internacional Rafael Núñez</h4>
+              <p class="text-xs md:text-sm text-on-surface-variant dark:text-gray-400 mt-1">A 4 km de distancia (15-20 minutos). Acceso directo por vías principales sin embotellamientos.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Pensado para Cada Viajero Section (#viajeros) -->
+  <section class="py-20 bg-surface-container-low dark:bg-zinc-800/60" id="viajeros">
+    <div class="px-4 max-w-7xl mx-auto">
+      <div class="text-center mb-16 reveal">
+        <span class="font-semibold text-xs text-secondary uppercase tracking-[0.25em] block mb-2">Experiencia Adaptada</span>
+        <h2 class="font-display text-3xl md:text-5xl font-bold text-on-surface dark:text-white">Pensado para Cada Viajero</h2>
+        <div class="w-16 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
+        
+        <div class="bg-white dark:bg-zinc-900 p-8 rounded-2xl border-l-4 border-primary shadow-sm hover:shadow-warm-lg transition-all duration-300">
+          <span class="material-symbols-outlined text-primary text-5xl mb-4">business_center</span>
+          <h3 class="font-display text-2xl font-bold text-on-surface dark:text-white mb-3">Viajero Corporativo & Ejecutivo</h3>
+          <p class="text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed mb-6">
+            Optimice su tiempo productivo. Nuestra cercanía estratégica al puerto y terminales industriales le ahorra horas de tráfico. Disfrute de WiFi de fibra dedicado, check-in exprés para llegadas tardías y factura oficial inmediata.
+          </p>
+          <div class="flex flex-wrap gap-2 text-xs font-semibold">
+            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full">WiFi Fibra 300M</span>
+            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full">Escritorio Amplio</span>
+            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full">Entorno Silencioso</span>
+            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full">Factura Electrónica</span>
+          </div>
+        </div>
+
+        <div class="bg-white dark:bg-zinc-900 p-8 rounded-2xl border-l-4 border-secondary shadow-sm hover:shadow-warm-lg transition-all duration-300">
+          <span class="material-symbols-outlined text-secondary text-5xl mb-4">beach_access</span>
+          <h3 class="font-display text-2xl font-bold text-on-surface dark:text-white mb-3">Turista Vacacional & Parejas</h3>
+          <p class="text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed mb-6">
+            Viva la auténtica Cartagena desde un refugio seguro y relajante. Contemple los mejores atardeceres sobre la bahía desde nuestra terraza panorámica y descanse plácidamente en camas de calidad superior.
+          </p>
+          <div class="flex flex-wrap gap-2 text-xs font-semibold">
+            <span class="bg-secondary/15 text-secondary px-3 py-1 rounded-full">Terraza Atardecer</span>
+            <span class="bg-secondary/15 text-secondary px-3 py-1 rounded-full">Barrio Seguro</span>
+            <span class="bg-secondary/15 text-secondary px-3 py-1 rounded-full">Desayuno Caribeño</span>
+            <span class="bg-secondary/15 text-secondary px-3 py-1 rounded-full">Asesoría Turística</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (#faq) -->
+  <section class="py-20 px-4 max-w-4xl mx-auto" id="faq">
+    <div class="text-center mb-12 reveal">
+      <span class="font-semibold text-xs text-secondary uppercase tracking-[0.25em] block mb-2">Transparencia Total</span>
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-on-surface dark:text-white">Preguntas Frecuentes</h2>
+      <p class="text-sm text-on-surface-variant dark:text-gray-400 mt-2">Resolvemos sus dudas de inmediato antes de reservar.</p>
+    </div>
+
+    <div class="space-y-4 reveal">
+      
+      <div class="faq-item border border-outline-variant/30 rounded-xl bg-surface-container-lowest dark:bg-zinc-800 overflow-hidden transition-all">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-base text-on-surface dark:text-white flex items-center justify-between gap-4">
+          <span>¿Por qué elegir hospedarse en el barrio Manga en vez del Centro Histórico?</span>
+          <span class="material-symbols-outlined text-primary transition-transform duration-300 icon font-bold">add</span>
+        </button>
+        <div class="content hidden p-5 pt-0 text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed border-t border-outline-variant/10">
+          Manga es una zona residencial señorial de alta seguridad, rodeada por la bahía de Cartagena. Le ofrece noches de descanso verdaderamente tranquilas y silenciosas, precios mucho más competitivos por metro cuadrado y facilidades de parqueadero, estando a tan solo 7 minutos en taxi del Centro Histórico.
+        </div>
+      </div>
+
+      <div class="faq-item border border-outline-variant/30 rounded-xl bg-surface-container-lowest dark:bg-zinc-800 overflow-hidden transition-all">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-base text-on-surface dark:text-white flex items-center justify-between gap-4">
+          <span>¿El WiFi en la habitación es apto para videollamadas Zoom o Teams de trabajo?</span>
+          <span class="material-symbols-outlined text-primary transition-transform duration-300 icon font-bold">add</span>
+        </button>
+        <div class="content hidden p-5 pt-0 text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed border-t border-outline-variant/10">
+          Sí. Contamos con una red dedicada de fibra óptica de 300 Mbps con repetidores en cada piso. Es óptimo para videollamadas en HD, streaming y trabajo remoto continuo sin caídas.
+        </div>
+      </div>
+
+      <div class="faq-item border border-outline-variant/30 rounded-xl bg-surface-container-lowest dark:bg-zinc-800 overflow-hidden transition-all">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-base text-on-surface dark:text-white flex items-center justify-between gap-4">
+          <span>¿Tienen servicio de parqueadero privado y recepción nocturna?</span>
+          <span class="material-symbols-outlined text-primary transition-transform duration-300 icon font-bold">add</span>
+        </button>
+        <div class="content hidden p-5 pt-0 text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed border-t border-outline-variant/10">
+          Disponemos de parqueadero cubierto vigilado las 24 horas y servicio de recepción continua. Si su vuelo o trayecto terrestre llega tarde en la noche, realizamos su check-in exprés sin ningún contratiempo.
+        </div>
+      </div>
+
+      <div class="faq-item border border-outline-variant/30 rounded-xl bg-surface-container-lowest dark:bg-zinc-800 overflow-hidden transition-all">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-base text-on-surface dark:text-white flex items-center justify-between gap-4">
+          <span>¿Expiden factura electrónica para cuentas corporativas de empresa?</span>
+          <span class="material-symbols-outlined text-primary transition-transform duration-300 icon font-bold">add</span>
+        </button>
+        <div class="content hidden p-5 pt-0 text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed border-t border-outline-variant/10">
+          Sí, emitimos facturación electrónica con RUT según la normativa DIAN para empresas y ejecutivos independientes. Puede solicitar su factura al realizar su reserva o al check-out.
+        </div>
+      </div>
+
+      <div class="faq-item border border-outline-variant/30 rounded-xl bg-surface-container-lowest dark:bg-zinc-800 overflow-hidden transition-all">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-base text-on-surface dark:text-white flex items-center justify-between gap-4">
+          <span>¿Cómo funciona la cotización y la reserva sin comisión intermediaria?</span>
+          <span class="material-symbols-outlined text-primary transition-transform duration-300 icon font-bold">add</span>
+        </button>
+        <div class="content hidden p-5 pt-0 text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed border-t border-outline-variant/10">
+          Al llenar nuestro formulario directo en esta página web, su solicitud llega directamente a nuestra gerencia de recepción. Le enviamos una oferta personalizada eliminando las comisiones de terceros, asegurándole la tarifa más baja garantizada.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Experiencias de Huéspedes (Testimonios) -->
+  <section class="py-20 px-4 max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 reveal">
+      <div>
+        <span class="font-semibold text-xs text-secondary uppercase tracking-[0.25em] block mb-2">Opiniones Reales</span>
+        <h2 class="font-display text-3xl md:text-5xl font-bold text-on-surface dark:text-white">Experiencias de Huéspedes</h2>
+      </div>
+      <div class="mt-4 md:mt-0 flex items-center gap-4">
+        <span class="text-xs font-semibold text-on-surface-variant dark:text-gray-400">Verificados en:</span>
+        <div class="flex items-center gap-3 bg-surface-container dark:bg-zinc-800 px-4 py-2 rounded-full">
+          <span class="font-bold text-xs text-emerald-600">TripAdvisor 4.9★</span>
+          <span class="text-gray-300">|</span>
+          <span class="font-bold text-xs text-blue-600">Booking.com 9.2/10</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+      
+      <div class="bg-surface-container-lowest dark:bg-zinc-800 p-6 rounded-2xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex text-amber-400 mb-4">
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+          </div>
+          <p class="text-sm italic text-on-surface-variant dark:text-gray-300 leading-relaxed mb-6">
+            "La ubicación en Manga es inmejorable para viajes de negocios. Muy tranquilo para descansar después del trabajo, impecable limpieza y el personal es increíblemente atento. Volveré sin duda."
+          </p>
+        </div>
+        <div class="flex items-center gap-3 pt-4 border-t border-outline-variant/10">
+          <div class="w-10 h-10 rounded-full bg-primary/20 text-primary font-bold flex items-center justify-center text-sm">CM</div>
+          <div>
+            <div class="font-bold text-sm text-on-surface dark:text-white">Carlos M.</div>
+            <div class="text-[11px] text-on-surface-variant dark:text-gray-400 uppercase font-medium">Viaje Corporativo • Bogotá</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-surface-container-lowest dark:bg-zinc-800 p-6 rounded-2xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex text-amber-400 mb-4">
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+          </div>
+          <p class="text-sm italic text-on-surface-variant dark:text-gray-300 leading-relaxed mb-6">
+            "Excelente relación calidad-precio. Las habitaciones son modernas y muy cómodas. La terraza para ver el atardecer sobre la bahía de Manga es un plus espectacular."
+          </p>
+        </div>
+        <div class="flex items-center gap-3 pt-4 border-t border-outline-variant/10">
+          <div class="w-10 h-10 rounded-full bg-secondary/20 text-secondary font-bold flex items-center justify-center text-sm">ES</div>
+          <div>
+            <div class="font-bold text-sm text-on-surface dark:text-white">Elena S.</div>
+            <div class="text-[11px] text-on-surface-variant dark:text-gray-400 uppercase font-medium">Turista Vacacional • Medellín</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-surface-container-lowest dark:bg-zinc-800 p-6 rounded-2xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex text-amber-400 mb-4">
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+            <span class="material-symbols-outlined fill">star</span>
+          </div>
+          <p class="text-sm italic text-on-surface-variant dark:text-gray-300 leading-relaxed mb-6">
+            "El WiFi funcionó perfecto para mis llamadas diarias de Zoom. El barrio es súper seguro para caminar en la noche y hay excelentes restaurantes locales a pocas cuadras."
+          </p>
+        </div>
+        <div class="flex items-center gap-3 pt-4 border-t border-outline-variant/10">
+          <div class="w-10 h-10 rounded-full bg-tertiary/20 text-tertiary font-bold flex items-center justify-center text-sm">AL</div>
+          <div>
+            <div class="font-bold text-sm text-on-surface dark:text-white">Andrés L.</div>
+            <div class="text-[11px] text-on-surface-variant dark:text-gray-400 uppercase font-medium">Nómada Digital • Argentina</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Final Urgent CTA Banner (#contacto) -->
+  <section class="relative py-20 bg-primary text-on-primary overflow-hidden" id="contacto">
+    <div class="absolute inset-0 opacity-10 pointer-events-none">
+      <svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 100 100">
+        <path d="M0 100 C 30 0 70 0 100 100 Z" fill="white"></path>
+      </svg>
+    </div>
+
+    <div class="relative z-10 px-4 max-w-5xl mx-auto text-center reveal">
+      <span class="inline-block text-xs uppercase tracking-[0.25em] font-semibold bg-white/20 px-4 py-1 rounded-full mb-4">
+        Reserva Directa Preferencial
+      </span>
+      <h2 class="font-display text-3xl md:text-5xl font-bold mb-4">
+        Asegure su estancia hoy mismo al mejor precio
+      </h2>
+      <p class="text-base md:text-lg opacity-90 max-w-2xl mx-auto font-light mb-8">
+        Estamos listos para brindarle la mejor experiencia en Cartagena de Indias. Complete su cotización o comuníquese directamente con nuestro equipo.
+      </p>
+
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-4 max-w-xl mx-auto">
+        <a href="#cotizar" class="w-full sm:w-auto px-8 py-4 bg-white text-primary font-bold text-sm rounded-lg hover:bg-surface-container transition-all shadow-xl flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined">edit_calendar</span>
+          <span>Cotizar en la Web</span>
+        </a>
+
+        <a href="https://wa.me/573053263782?text=Hola%20Neos%20Hotel,%20quiero%20reservar%20directamente" target="_blank" class="w-full sm:w-auto px-8 py-4 bg-[#25D366] text-white font-bold text-sm rounded-lg hover:opacity-90 transition-all flex items-center justify-center gap-2 shadow-xl">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.522-2.961-2.638-.087-.117-.708-.941-.708-1.794s.437-1.273.593-1.441c.155-.169.339-.211.452-.211.113 0 .226.001.325.006.102.005.242-.039.379.297.141.344.482 1.171.523 1.256.041.085.069.184.013.297-.056.113-.085.184-.169.282-.085.099-.177.22-.254.296-.088.087-.179.182-.077.358.102.176.452.747.969 1.207.667.595 1.229.779 1.405.864.176.085.282.071.387-.05.105-.12.452-.523.571-.705.119-.182.239-.153.402-.093.163.06 1.033.487 1.21.574.177.087.296.13.339.202.042.071.042.413-.102.818zM12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm0 22c-5.514 0-10-4.486-10-10s4.486-10 10-10 10 4.486 10 10-4.486 10-10 10z"/></svg>
+          <span>WhatsApp Directo</span>
+        </a>
+
+        <a href="mailto:neoshotelctg@gmail.com" class="w-full sm:w-auto px-8 py-4 border border-white text-white font-bold text-sm rounded-lg hover:bg-white/10 transition-all flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined">mail</span>
+          <span>Enviar Correo</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-zinc-900 text-gray-300 py-16 border-t border-zinc-800">
+    <div class="px-4 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div class="md:col-span-1">
+        <div class="font-display text-2xl font-bold text-white mb-3">Neos Hotel Cartagena</div>
+        <p class="text-xs text-gray-400 leading-relaxed mb-4">
+          Su refugio de elegancia y confort en el exclusivo barrio residencial de Manga, Cartagena de Indias.
+        </p>
+        <div class="text-[11px] text-amber-400 font-semibold uppercase tracking-wider">Registro Nacional de Turismo: RNT 98587</div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-xs uppercase tracking-widest text-primary mb-4">Navegación</h4>
+        <ul class="space-y-2 text-xs">
+          <li><a href="#habitaciones" class="hover:text-white transition-colors">Habitaciones & Tarifas</a></li>
+          <li><a href="#servicios" class="hover:text-white transition-colors">Servicios Incluidos</a></li>
+          <li><a href="#ubicacion" class="hover:text-white transition-colors">Ubicación Destino Manga</a></li>
+          <li><a href="#viajeros" class="hover:text-white transition-colors">Corporativos & Turismo</a></li>
+          <li><a href="#faq" class="hover:text-white transition-colors">Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-xs uppercase tracking-widest text-primary mb-4">Políticas & Legal</h4>
+        <ul class="space-y-2 text-xs">
+          <li><a href="#" class="hover:text-white transition-colors">Política de Privacidad</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Términos y Condiciones</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Tratamiento de Datos Personal</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Prevención ESCNNA</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-xs uppercase tracking-widest text-primary mb-4">Contacto Directo</h4>
+        <ul class="space-y-2 text-xs text-gray-400">
+          <li class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-sm text-primary">location_on</span>
+            <span>Manga, Cartagena, Colombia</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-sm text-primary">call</span>
+            <a href="tel:+573053263782" class="hover:text-white">+57 305 326 3782</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-sm text-primary">mail</span>
+            <a href="mailto:neoshotelctg@gmail.com" class="hover:text-white">neoshotelctg@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-12 pt-6 border-t border-zinc-800 text-center text-xs text-gray-500 px-4">
+      <p>© 2026 Neos Hotel Cartagena. Todos los derechos reservados. Sitio optimizado para alta velocidad y conversión de reservas.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Concierge Widget -->
+  <a href="https://wa.me/573053263782?text=Hola%20Neos%20Hotel,%20quisiera%20cotizar%20mi%20estad%C3%ADa" target="_blank" aria-label="Contacto directo WhatsApp" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-3.5 rounded-full shadow-2xl hover:scale-110 transition-all flex items-center justify-center group">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.522-2.961-2.638-.087-.117-.708-.941-.708-1.794s.437-1.273.593-1.441c.155-.169.339-.211.452-.211.113 0 .226.001.325.006.102.005.242-.039.379.297.141.344.482 1.171.523 1.256.041.085.069.184.013.297-.056.113-.085.184-.169.282-.085.099-.177.22-.254.296-.088.087-.179.182-.077.358.102.176.452.747.969 1.207.667.595 1.229.779 1.405.864.176.085.282.071.387-.05.105-.12.452-.523.571-.705.119-.182.239-.153.402-.093.163.06 1.033.487 1.21.574.177.087.296.13.339.202.042.071.042.413-.102.818zM12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm0 22c-5.514 0-10-4.486-10-10s4.486-10 10-10 10 4.486 10 10-4.486 10-10 10z"/></svg>
+    <span class="absolute right-full mr-3 bg-zinc-900 text-white text-xs font-semibold px-3 py-1.5 rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-md">
+      ¿Dudas rápidas? Escríbanos
+    </span>
+  </a>
+
+  <!-- Room Details Quick-View Modal -->
+  <div id="roomModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-surface-container-lowest dark:bg-zinc-800 max-w-2xl w-full rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/30 max-h-[90vh] overflow-y-auto relative animate-in fade-in zoom-in-95 duration-200">
+      
+      <button onclick="closeRoomModal()" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black transition-colors">
+        <span class="material-symbols-outlined text-xl">close</span>
+      </button>
+
+      <div class="relative aspect-[16/9]">
+        <img id="modalRoomImg" src="" alt="Habitación" class="w-full h-full object-cover">
+        <div class="absolute bottom-4 left-4 bg-primary text-white font-bold text-sm px-4 py-1 rounded-full shadow-md" id="modalRoomPrice"></div>
+      </div>
+
+      <div class="p-6">
+        <h3 id="modalRoomTitle" class="font-display text-2xl font-bold text-on-surface dark:text-white mb-2"></h3>
+        <p id="modalRoomDesc" class="text-sm text-on-surface-variant dark:text-gray-300 mb-6 leading-relaxed"></p>
+
+        <h4 class="font-bold text-xs uppercase tracking-wider text-primary mb-3">Servicios & Características Incluidas</h4>
+        <ul id="modalRoomFeatures" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-on-surface-variant dark:text-gray-300 mb-6"></ul>
+
+        <div class="pt-4 border-t border-outline-variant/20 flex justify-end gap-3">
+          <button onclick="closeRoomModal()" class="px-5 py-2.5 rounded-lg border border-outline-variant text-xs font-semibold text-on-surface dark:text-white hover:bg-surface-container">Cerrar</button>
+          <button id="modalQuoteBtn" onclick="" class="bg-primary hover:bg-primary-container text-white px-6 py-2.5 rounded-lg text-xs font-bold shadow-sm">Cotizar esta Habitación</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Submission Confirmation Modal -->
+  <div id="confirmModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-surface-container-lowest dark:bg-zinc-800 max-w-md w-full rounded-2xl p-8 text-center shadow-2xl border border-outline-variant/30 space-y-4">
+      <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 mx-auto flex items-center justify-center">
+        <span class="material-symbols-outlined text-4xl">check_circle</span>
+      </div>
+
+      <h3 class="font-display text-2xl font-bold text-on-surface dark:text-white">¡Cotización Enviada con Éxito!</h3>
+      <p class="text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed">
+        Gracias <strong id="confirmLeadName" class="text-primary"></strong>. Hemos recibido los detalles de su viaje a Cartagena. Nuestro equipo concierge enviará la propuesta prioritaria a su correo y WhatsApp en < 15 minutos.
+      </p>
+
+      <div class="bg-surface-container dark:bg-zinc-900 p-4 rounded-xl text-left text-xs space-y-1">
+        <div><strong>Folio de Solicitud:</strong> <span id="confirmRef">NEOS-8492</span></div>
+        <div><strong>Garantía:</strong> Tarifa Directa Sin Comisiones de Intermediarios</div>
+      </div>
+
+      <button onclick="closeConfirmModal()" class="w-full bg-primary hover:bg-primary-container text-white py-3 rounded-lg text-sm font-bold shadow-warm">
+        Entendido, Volver al Sitio
+      </button>
+    </div>
+  </div>
+
+  <script>
+    let currentStep = 1;
+
+    function updateFormSummary() {
+      const tripSelected = document.querySelector('input[name="trip_type"]:checked')?.value || 'Corporativo / Negocios';
+      document.getElementById('summaryTrip').innerText = tripSelected;
+
+      const guestVal = document.getElementById('guest_count').value;
+      const roomVal = document.getElementById('room_preference').value;
+      document.getElementById('summaryRoom').innerText = `${guestVal.split(' ')[0]} Huéspedes • ${roomVal.split(' ($')[0]}`;
+
+      const checkin = document.getElementById('checkin_date').value;
+      const checkout = document.getElementById('checkout_date').value;
+      if (checkin && checkout) {
+        document.getElementById('summaryDates').innerText = `${checkin} al ${checkout}`;
+      } else {
+        document.getElementById('summaryDates').innerText = 'Por definir';
+      }
+    }
+
+    function nextStep(step) {
+      document.querySelectorAll('.step-content').forEach(el => el.classList.add('hidden'));
+      document.getElementById(`step-${step}`).classList.remove('hidden');
+      currentStep = step;
+
+      document.querySelectorAll('.step-dot').forEach((dot, index) => {
+        const dotStep = index + 1;
+        if (dotStep < step) {
+          dot.classList.add('step-completed');
+          dot.classList.remove('step-active');
+        } else if (dotStep === step) {
+          dot.classList.add('step-active');
+          dot.classList.remove('step-completed');
+        } else {
+          dot.classList.remove('step-completed', 'step-active');
+        }
+      });
+
+      const progressPct = ((step - 1) / 3) * 100;
+      document.getElementById('progressBar').style.width = `${progressPct}%`;
+      updateFormSummary();
+    }
+
+    function prevStep(step) {
+      nextStep(step);
+    }
+
+    document.querySelectorAll('.trip-card').forEach(card => {
+      card.addEventListener('click', function() {
+        document.querySelectorAll('.trip-card').forEach(c => {
+          c.classList.remove('border-primary');
+          c.classList.add('border-outline-variant/30');
+          c.querySelector('.radio-check').innerText = '';
+          c.querySelector('.radio-check').classList.remove('bg-primary', 'border-primary');
+        });
+
+        this.classList.add('border-primary');
+        this.classList.remove('border-outline-variant/30');
+        const checkSpan = this.querySelector('.radio-check');
+        checkSpan.innerText = '✓';
+        checkSpan.classList.add('bg-primary', 'border-primary');
+
+        const radio = this.querySelector('input[type="radio"]');
+        if (radio) radio.checked = true;
+        updateFormSummary();
+      });
+    });
+
+    document.getElementById('guest_count').addEventListener('change', updateFormSummary);
+    document.getElementById('room_preference').addEventListener('change', updateFormSummary);
+    document.getElementById('checkin_date').addEventListener('change', updateFormSummary);
+    document.getElementById('checkout_date').addEventListener('change', updateFormSummary);
+
+    function submitConciergeForm() {
+      const name = document.getElementById('lead_name').value.trim();
+      const email = document.getElementById('lead_email').value.trim();
+      const phone = document.getElementById('lead_phone').value.trim();
+
+      if (!name || !email || !phone) {
+        alert('Por favor complete su Nombre, Email y WhatsApp para recibir la cotización.');
+        return;
+      }
+
+      document.getElementById('confirmLeadName').innerText = name;
+      document.getElementById('confirmRef').innerText = 'NEOS-' + Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('confirmModal').classList.remove('hidden');
+    }
+
+    function closeConfirmModal() {
+      document.getElementById('confirmModal').classList.add('hidden');
+      document.getElementById('conciergeForm').reset();
+      nextStep(1);
+    }
+
+    function selectRoomForQuote(roomName) {
+      const select = document.getElementById('room_preference');
+      select.value = roomName;
+      updateFormSummary();
+      const target = document.getElementById('cotizar');
+      target.scrollIntoView({ behavior: 'smooth' });
+      nextStep(2);
+    }
+
+    function openRoomModal(title, price, desc, features, imgUrl) {
+      document.getElementById('modalRoomTitle').innerText = title;
+      document.getElementById('modalRoomPrice').innerText = price + ' / noche';
+      document.getElementById('modalRoomDesc').innerText = desc;
+      document.getElementById('modalRoomImg').src = imgUrl;
+
+      const featList = document.getElementById('modalRoomFeatures');
+      featList.innerHTML = features.map(f => `<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span><span>${f}</span></li>`).join('');
+
+      document.getElementById('modalQuoteBtn').onclick = function() {
+        closeRoomModal();
+        selectRoomForQuote(title);
+      };
+
+      document.getElementById('roomModal').classList.remove('hidden');
+    }
+
+    function closeRoomModal() {
+      document.getElementById('roomModal').classList.add('hidden');
+    }
+
+    function filterRooms(category) {
+      document.querySelectorAll('.room-tab').forEach(t => t.classList.remove('bg-primary', 'text-white'));
+      event.target.classList.add('bg-primary', 'text-white');
+
+      const cards = document.querySelectorAll('.room-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const content = item.querySelector('.content');
+      const icon = item.querySelector('.icon');
+
+      const isHidden = content.classList.contains('hidden');
+
+      document.querySelectorAll('.faq-item .content').forEach(c => c.classList.add('hidden'));
+      document.querySelectorAll('.faq-item .icon').forEach(i => {
+        i.innerText = 'add';
+        i.classList.remove('rotate-45');
+      });
+
+      if (isHidden) {
+        content.classList.remove('hidden');
+        icon.innerText = 'remove';
+      }
+    }
+
+    function initScrollReveal() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    }
+    document.addEventListener('DOMContentLoaded', initScrollReveal);
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    function toggleTheme() {
+      document.documentElement.classList.toggle('dark');
+      const isDark = document.documentElement.classList.contains('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    }
+    document.getElementById('themeToggle').addEventListener('click', toggleTheme);
+    document.getElementById('themeToggleMobile').addEventListener('click', toggleTheme);
+
+    if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+  </script>
+</body>
+</html>
