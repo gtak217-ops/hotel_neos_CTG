@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestras Habitaciones | Neos Hotel Cartagena</title>
+  <meta name="description" content="Explore nuestras opciones de alojamiento de lujo en Manga, Cartagena. Habitaciones diseñadas para su confort, tranquilidad y productividad. Reservas directas con tarifas preferenciales.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23994127'><path d='M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z'/></svg>">
+
+  <!-- Tailwind CSS & Plugins -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  
+  <!-- Google Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container": "#f0eded",
+            "on-surface": "#1b1c1c",
+            "tertiary": "#006195",
+            "primary-fixed-dim": "#ffb5a0",
+            "tertiary-fixed-dim": "#94ccff",
+            "surface-container-low": "#f6f3f2",
+            "inverse-surface": "#1e1e1e",
+            "on-tertiary-container": "#fdfcff",
+            "secondary-fixed": "#ffe088",
+            "surface-container-high": "#eae7e7",
+            "secondary-fixed-dim": "#e9c349",
+            "outline": "#89726c",
+            "inverse-primary": "#ffb5a0",
+            "surface-bright": "#fcf9f8",
+            "on-background": "#1b1c1c",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#9c4329",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#0d7ab9",
+            "surface-variant": "#e4e2e1",
+            "on-error": "#ffffff",
+            "on-secondary-fixed-variant": "#574500",
+            "outline-variant": "#dcc1ba",
+            "on-tertiary-fixed": "#001d32",
+            "on-secondary-fixed": "#241a00",
+            "primary-container": "#b8583d",
+            "surface-dim": "#dcd9d9",
+            "primary-fixed": "#ffdbd1",
+            "on-primary-fixed-variant": "#7d2c14",
+            "on-secondary-container": "#745c00",
+            "primary": "#994127",
+            "surface-container-lowest": "#ffffff",
+            "on-error-container": "#93000a",
+            "secondary-container": "#fed65b",
+            "surface-container-highest": "#e4e2e1",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#f3f0f0",
+            "on-primary-container": "#fffbff",
+            "on-secondary": "#ffffff",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#3b0900",
+            "secondary": "#735c00",
+            "surface": "#fcf9f8",
+            "on-surface-variant": "#56423d",
+            "on-tertiary-fixed-variant": "#004b74",
+            "background": "#fcf9f8",
+            "tertiary-fixed": "#cde5ff"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            "sans": ["Montserrat", "sans-serif"],
+            "display": ["Playfair Display", "serif"],
+            "label-lg": ["Montserrat", "sans-serif"],
+            "headline-lg": ["Playfair Display", "serif"]
+          },
+          boxShadow: {
+            "warm": "0 12px 32px -4px rgba(153, 65, 39, 0.08)",
+            "warm-lg": "0 20px 40px -8px rgba(153, 65, 39, 0.15)",
+            "gold": "0 8px 24px -2px rgba(115, 92, 0, 0.12)"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f0eded;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #994127;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="bg-background dark:bg-zinc-900 text-on-surface dark:text-gray-100 font-sans selection:bg-primary/20 selection:text-primary transition-colors duration-300">
+
+  <!-- Top Announcement Bar -->
+  <aside aria-label="Anuncio especial" class="bg-primary text-on-primary text-xs py-2 px-4 text-center font-medium tracking-wide flex justify-center items-center gap-2">
+    <span class="material-symbols-outlined text-sm">auto_awesome</span>
+    <span><strong>Garantía de Mejor Tarifa Directa:</strong> Cotice en nuestra web y reciba hasta 15% de descuento vs. Booking</span>
+    <span class="hidden md:inline text-white/70">| Atendemos cotizaciones corporativas en &lt; 15 min</span>
+  </aside>
+
+  <!-- Top Navigation Bar -->
+  <nav class="sticky top-0 w-full z-40 bg-surface/90 dark:bg-zinc-900/90 backdrop-blur-md border-b border-outline-variant/20 shadow-sm transition-all duration-300" id="navbar">
+    <div class="flex justify-between items-center h-20 px-4 md:px-8 max-w-7xl mx-auto">
+      <!-- Logo -->
+      <a href="./index.html" class="flex items-center gap-2 group">
+        <span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">hotel</span>
+        <div class="flex flex-col">
+          <span class="font-display text-xl font-bold tracking-tight text-primary dark:text-inverse-primary leading-tight">Neos Hotel</span>
+          <span class="text-[10px] uppercase tracking-[0.25em] text-secondary dark:text-secondary-fixed font-semibold">Cartagena • Manga</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="hidden lg:flex items-center space-x-8 text-sm font-semibold tracking-wider text-on-surface-variant dark:text-gray-300">
+        <a href="./habitaciones.html" class="text-primary dark:text-inverse-primary border-b-2 border-primary dark:border-inverse-primary py-1">Habitaciones</a>
+        <a href="./index.html#servicios" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Servicios</a>
+        <a href="./index.html#ubicacion" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Ubicación</a>
+        <a href="./index.html#cotizar" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Contacto</a>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="hidden sm:flex items-center gap-4">
+        <button id="themeToggle" title="Cambiar tema" class="p-2 rounded-full hover:bg-surface-container-high dark:hover:bg-zinc-800 text-on-surface-variant transition-colors">
+          <span class="material-symbols-outlined text-xl block dark:hidden">dark_mode</span>
+          <span class="material-symbols-outlined text-xl hidden dark:block text-amber-400">light_mode</span>
+        </button>
+        <a href="./index.html#cotizar" class="bg-primary text-on-primary px-6 py-2.5 rounded-lg text-sm font-semibold tracking-wide hover:bg-primary-container transition-all duration-300 shadow-warm hover:shadow-warm-lg active:scale-95 flex items-center gap-2">
+          <span class="material-symbols-outlined text-lg">edit_calendar</span>
+          <span>RESERVAR AHORA</span>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <div class="flex items-center gap-2 sm:hidden">
+        <button id="themeToggleMobile" class="p-2 text-on-surface-variant">
+          <span class="material-symbols-outlined text-xl block dark:hidden">dark_mode</span>
+          <span class="material-symbols-outlined text-xl hidden dark:block text-amber-400">light_mode</span>
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir menú" class="p-2 rounded-lg hover:bg-surface-container-high dark:hover:bg-zinc-800 text-primary">
+          <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden sm:hidden border-t border-outline-variant/20 bg-surface dark:bg-zinc-900 px-6 py-6 space-y-4 shadow-xl">
+      <a href="./habitaciones.html" class="block font-medium text-lg text-primary py-2 border-b border-surface-container">Habitaciones</a>
+      <a href="./index.html#servicios" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Servicios & Amenidades</a>
+      <a href="./index.html#ubicacion" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Ubicación Destino Manga</a>
+      <a href="./index.html#cotizar" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Contacto</a>
+      <div class="pt-4">
+        <a href="./index.html#cotizar" class="w-full bg-primary text-on-primary text-center px-6 py-3 rounded-lg font-semibold block shadow-warm">
+          RESERVAR AHORA
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="py-16 md:py-24 bg-surface-container-low dark:bg-zinc-900 border-b border-outline-variant/20 relative">
+    <div class="max-w-4xl mx-auto text-center px-4">
+      <span class="text-xs uppercase tracking-[0.2em] font-bold text-secondary dark:text-amber-500 block mb-3">EXPERIENCIA NEOS</span>
+      <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-on-surface dark:text-white leading-tight">
+        Nuestras Habitaciones
+      </h1>
+      <p class="font-sans text-base md:text-lg text-on-surface-variant dark:text-gray-300 max-w-2xl mx-auto leading-relaxed">
+        Descubra un refugio de sofisticación donde la arquitectura colonial se encuentra con el confort moderno. Cada habitación está diseñada para ofrecer una estancia tranquila y lujosa en el corazón de Cartagena.
+      </p>
+    </div>
+  </header>
+
+  <!-- Detailed Rooms Section -->
+  <main class="py-20 px-4 max-w-7xl mx-auto space-y-24 md:space-y-32">
+
+    <!-- Room 1: Doble Estándar -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center reveal">
+      <!-- Image Left (Carousel) -->
+      <div class="lg:col-span-7 rounded-2xl overflow-hidden shadow-warm-lg aspect-[16/10] bg-surface-container relative group">
+        <div class="flex transition-transform duration-500 ease-out h-full w-full" id="carousel-doble-estandar">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80" alt="Habitación Doble Estándar - Vista Principal" class="w-full h-full object-cover flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80" alt="Habitación Doble Estándar - Baño Privado" class="w-full h-full object-cover flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1200&q=80" alt="Habitación Doble Estándar - Detalle Decoración" class="w-full h-full object-cover flex-shrink-0">
+        </div>
+        
+        <!-- Controls -->
+        <button class="absolute top-1/2 left-4 -translate-y-1/2 w-10 h-10 rounded-full bg-black/40 text-white flex items-center justify-center hover:bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity" onclick="moveSlide('doble-estandar', -1)">
+          <span class="material-symbols-outlined">chevron_left</span>
+        </button>
+        <button class="absolute top-1/2 right-4 -translate-y-1/2 w-10 h-10 rounded-full bg-black/40 text-white flex items-center justify-center hover:bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity" onclick="moveSlide('doble-estandar', 1)">
+          <span class="material-symbols-outlined">chevron_right</span>
+        </button>
+        
+        <!-- Indicators -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2" id="indicators-doble-estandar">
+          <span class="w-2.5 h-2.5 rounded-full bg-white/50 cursor-pointer transition-all duration-300" onclick="goToSlide('doble-estandar', 0)"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-white/30 cursor-pointer transition-all duration-300" onclick="goToSlide('doble-estandar', 1)"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-white/30 cursor-pointer transition-all duration-300" onclick="goToSlide('doble-estandar', 2)"></span>
+        </div>
+      </div>
+      <!-- Details Right -->
+      <div class="lg:col-span-5 space-y-6">
+        <div>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-on-surface dark:text-white mb-2">Doble Estándar</h2>
+          <div class="text-xl font-display font-semibold text-secondary dark:text-amber-400">
+            $180.000 COP <span class="text-xs font-sans text-on-surface-variant dark:text-gray-400">/ noche</span>
+          </div>
+        </div>
+        <p class="text-sm md:text-base text-on-surface-variant dark:text-gray-300 leading-relaxed">
+          Un espacio acogedor diseñado para el descanso absoluto. Disfrute de la calidez de nuestros acabados en madera fina y la suave iluminación natural que inunda cada rincón.
+        </p>
+        
+        <!-- Amenities Grid -->
+        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-outline-variant/20 text-xs text-on-surface-variant dark:text-gray-300">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-lg">wifi</span>
+            <span>WiFi Gratis</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-lg">tv</span>
+            <span>TV 43"</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-lg">king_bed</span>
+            <span>Cama Doble</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-lg">shower</span>
+            <span>Baño Privado</span>
+          </div>
+        </div>
+
+        <div class="pt-6">
+          <a href="./index.html?room=Doble%20Est%C3%A1ndar#cotizar" class="inline-flex items-center justify-center px-8 py-3.5 border border-secondary text-secondary dark:border-amber-400 dark:text-amber-400 rounded-lg text-xs font-bold tracking-wider hover:bg-secondary hover:text-white dark:hover:bg-amber-400 dark:hover:text-zinc-900 transition-all shadow-sm">
+            RESERVAR AHORA
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Room 2: Suite Imperial -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center reveal">
+      <!-- Details Left -->
+      <div class="lg:col-span-5 order-2 lg:order-1 space-y-6">
+        <div>
+          <!-- Badge -->
+          <span class="inline-block text-[10px] uppercase tracking-widest font-bold bg-[#ffdbd1] text-[#7d2c14] dark:bg-[#7d2c14] dark:text-[#ffdbd1] px-3 py-1 rounded-full mb-3">
+            FAVORITO DE LOS HUÉSPEDES
+          </span>
+          <h2 class="font-display text-3xl md:text-4xl font-bold text-on-surface dark:text-white mb-2">Suite Imperial</h2>
+          <div class="text-xl font-display font-semibold text-secondary dark:text-amber-400">
+            $280.000 COP <span class="text-xs font-sans text-on-surface-variant dark:text-gray-400">/ noche</span>
+          </div>
+        </div>
+        <p class="text-sm md:text-base text-on-surface-variant dark:text-gray-300 leading-relaxed">
+          Inspirada en el caribe, esta amplia suite ofrece techos altos y una vista privilegiada de la ciudad histórica. El equilibrio perfecto entre texturas rústicas y elegancia contemporánea.
+        </p>
+
+        <!-- Amenities Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-outline-variant/20 text-xs text-on-surface-variant dark:text-gray-300">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-lg">ac_unit</span>
+            <span>Aire Acond.</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-lg">local_bar</span>
+            <span>Minibar Premium</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary text-lg">apartment</span>
+            <span>Vista Ciudad</span>
+          </div>
+        </div>
+
+        <div class="pt-6">
+          <a href="./index.html?room=Suite%20Caribe%C3%B1a#cotizar" class="inline-flex items-center justify-center px-8 py-3.5 bg-primary hover:bg-primary-container text-white rounded-lg text-xs font-bold tracking-wider transition-all shadow-warm">
+            RESERVAR SUITE
+          </a>
+        </div>
+      </div>
+      <!-- Image Right (Carousel) -->
+      <div class="lg:col-span-7 order-1 lg:order-2 rounded-2xl overflow-hidden shadow-warm-lg aspect-[16/10] bg-surface-container relative group">
+        <div class="flex transition-transform duration-500 ease-out h-full w-full" id="carousel-suite-imperial">
+          <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1200&q=80" alt="Suite Imperial - Vista Cama King" class="w-full h-full object-cover flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80" alt="Suite Imperial - Sala de Estar" class="w-full h-full object-cover flex-shrink-0">
+          <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=80" alt="Suite Imperial - Baño Premium" class="w-full h-full object-cover flex-shrink-0">
+        </div>
+        
+        <!-- Controls -->
+        <button class="absolute top-1/2 left-4 -translate-y-1/2 w-10 h-10 rounded-full bg-black/40 text-white flex items-center justify-center hover:bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity" onclick="moveSlide('suite-imperial', -1)">
+          <span class="material-symbols-outlined">chevron_left</span>
+        </button>
+        <button class="absolute top-1/2 right-4 -translate-y-1/2 w-10 h-10 rounded-full bg-black/40 text-white flex items-center justify-center hover:bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity" onclick="moveSlide('suite-imperial', 1)">
+          <span class="material-symbols-outlined">chevron_right</span>
+        </button>
+        
+        <!-- Indicators -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2" id="indicators-suite-imperial">
+          <span class="w-2.5 h-2.5 rounded-full bg-white/50 cursor-pointer transition-all duration-300" onclick="goToSlide('suite-imperial', 0)"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-white/30 cursor-pointer transition-all duration-300" onclick="goToSlide('suite-imperial', 1)"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-white/30 cursor-pointer transition-all duration-300" onclick="goToSlide('suite-imperial', 2)"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Room 3 and 4: Cards Row -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
+      
+      <!-- Card 1: Habitación Corporativa -->
+      <div class="bg-surface-container-lowest dark:bg-zinc-800 p-8 rounded-2xl shadow-warm border border-outline-variant/10 flex flex-col justify-between group hover:shadow-warm-lg hover:-translate-y-1 transition-all duration-300">
+        <div class="space-y-6">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 text-primary dark:bg-primary/20 dark:text-inverse-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-2xl font-bold">business_center</span>
+          </div>
+          <div>
+            <h3 class="font-display text-2xl font-bold text-on-surface dark:text-white mb-2">Habitación Corporativa</h3>
+            <p class="text-xs md:text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed">
+              Equipada con escritorio ergonómico y WiFi de alta velocidad simétrico. Ideal para viajeros de negocios que no comprometen la comodidad.
+            </p>
+          </div>
+          
+          <!-- Bullets -->
+          <ul class="space-y-2 text-xs text-on-surface-variant dark:text-gray-300 font-medium">
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary dark:bg-amber-400"></span>
+              <span>Escritorio Ergonómico</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary dark:bg-amber-400"></span>
+              <span>Conectividad 300Mbps</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary dark:bg-amber-400"></span>
+              <span>Iluminación Focalizada</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pt-8 mt-6 border-t border-outline-variant/20 flex justify-between items-center">
+          <div class="font-display font-semibold text-lg text-on-surface dark:text-white">
+            $195.000 <span class="text-[10px] font-sans font-normal text-on-surface-variant">COP</span>
+          </div>
+          <a href="./index.html?room=Habitaci%C3%B3n%20Corporativa#cotizar" class="text-primary hover:text-primary-container dark:text-inverse-primary dark:hover:text-primary-fixed-dim text-xs font-bold uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+            <span>Reservar</span>
+            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2: Doble con A/C Premium -->
+      <div class="bg-surface-container-lowest dark:bg-zinc-800 p-8 rounded-2xl shadow-warm border border-outline-variant/10 flex flex-col justify-between group hover:shadow-warm-lg hover:-translate-y-1 transition-all duration-300">
+        <div class="space-y-6">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 text-primary dark:bg-primary/20 dark:text-inverse-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-2xl font-bold">ac_unit</span>
+          </div>
+          <div>
+            <h3 class="font-display text-2xl font-bold text-on-surface dark:text-white mb-2">Doble con A/C Premium</h3>
+            <p class="text-xs md:text-sm text-on-surface-variant dark:text-gray-300 leading-relaxed">
+              Control total del clima con tecnología ultra-silenciosa. Disfrute de amenidades premium y una cama King-size seleccionada para su descanso.
+            </p>
+          </div>
+          
+          <!-- Bullets -->
+          <ul class="space-y-2 text-xs text-on-surface-variant dark:text-gray-300 font-medium">
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary dark:bg-amber-400"></span>
+              <span>Climatización Inverter</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary dark:bg-amber-400"></span>
+              <span>Cama King Size</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary dark:bg-amber-400"></span>
+              <span>Kit de Aseo Orgánico</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pt-8 mt-6 border-t border-outline-variant/20 flex justify-between items-center">
+          <div class="font-display font-semibold text-lg text-on-surface dark:text-white">
+            $210.000 <span class="text-[10px] font-sans font-normal text-on-surface-variant">COP</span>
+          </div>
+          <a href="./index.html?room=Doble%20con%20A/C#cotizar" class="text-primary hover:text-primary-container dark:text-inverse-primary dark:hover:text-primary-fixed-dim text-xs font-bold uppercase tracking-wider flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+            <span>Reservar</span>
+            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Policies Section -->
+    <section class="max-w-4xl mx-auto reveal">
+      <div class="bg-surface-container-lowest dark:bg-zinc-800 rounded-2xl p-8 md:p-12 shadow-warm border border-outline-variant/20">
+        <h2 class="font-display text-2xl md:text-3xl font-bold text-center text-on-surface dark:text-white mb-8">
+          Políticas de Reserva
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-sm leading-relaxed text-on-surface-variant dark:text-gray-300">
+          
+          <!-- Column 1: Horarios -->
+          <div class="space-y-4">
+            <h3 class="font-bold text-xs uppercase tracking-wider text-secondary dark:text-amber-500 border-b border-outline-variant/20 pb-2">
+              HORARIOS
+            </h3>
+            <div class="flex justify-between font-medium">
+              <span>Check-in:</span>
+              <span class="text-on-surface dark:text-white font-bold">03:00 PM</span>
+            </div>
+            <div class="flex justify-between font-medium">
+              <span>Check-out:</span>
+              <span class="text-on-surface dark:text-white font-bold">12:00 PM</span>
+            </div>
+          </div>
+
+          <!-- Column 2: Cancelación -->
+          <div class="space-y-4">
+            <h3 class="font-bold text-xs uppercase tracking-wider text-secondary dark:text-amber-500 border-b border-outline-variant/20 pb-2">
+              CANCELACIÓN
+            </h3>
+            <p class="text-xs">
+              Cancelación gratuita hasta 48 horas antes de la llegada. En caso de no presentarse o cancelar fuera de tiempo, se cobrará la primera noche.
+            </p>
+          </div>
+          
+        </div>
+
+        <div class="text-center text-[11px] text-gray-500 italic mt-8">
+          * Sujeto a disponibilidad y términos específicos de temporada.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#1b1c1c] text-white pt-16 pb-8 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Brand & Story -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary-fixed-dim text-3xl">hotel</span>
+          <span class="font-display text-xl font-bold tracking-tight text-white leading-tight">Neos Hotel</span>
+        </div>
+        <p class="text-xs text-gray-400 leading-relaxed">
+          Ubicado en Manga, Cartagena de Indias. Fusionamos hospitalidad boutique premium con tranquilidad residencial. Diseñado para ejecutivos y viajeros exigentes.
+        </p>
+      </div>
+
+      <!-- Quick Navigation -->
+      <div class="space-y-4">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-secondary-fixed">NAVEGACIÓN</h4>
+        <ul class="space-y-2 text-xs text-gray-400 font-medium">
+          <li><a href="./habitaciones.html" class="hover:text-primary-fixed-dim transition-colors">Habitaciones</a></li>
+          <li><a href="./index.html#servicios" class="hover:text-primary-fixed-dim transition-colors">Servicios</a></li>
+          <li><a href="./index.html#ubicacion" class="hover:text-primary-fixed-dim transition-colors">Ubicación</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal Info -->
+      <div class="space-y-4">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-secondary-fixed">LEGAL</h4>
+        <ul class="space-y-2 text-xs text-gray-400 font-medium">
+          <li><a href="#" class="hover:text-primary-fixed-dim transition-colors">Términos y Condiciones</a></li>
+          <li><a href="#" class="hover:text-primary-fixed-dim transition-colors">Políticas de Privacidad</a></li>
+        </ul>
+      </div>
+
+      <!-- Location / Info -->
+      <div class="space-y-4">
+        <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-secondary-fixed">UBICACIÓN</h4>
+        <p class="text-xs text-gray-400 leading-relaxed">
+          Barrio Manga, Calle Real.<br>
+          Cartagena de Indias, Colombia.<br>
+          <strong>Tel:</strong> +57 305 326 3782
+        </p>
+      </div>
+
+    </div>
+
+    <div class="mt-12 pt-6 border-t border-zinc-800 text-center text-xs text-gray-500 px-4">
+      <p>© 2026 Neos Hotel Cartagena. Todos los derechos reservados. Sitio optimizado para alta velocidad y conversión de reservas.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript application logic -->
+  <script>
+    // Carousel logic
+    const carouselStates = {
+      'doble-estandar': { current: 0, total: 3 },
+      'suite-imperial': { current: 0, total: 3 }
+    };
+
+    function updateCarousel(id) {
+      const state = carouselStates[id];
+      const slidesContainer = document.getElementById(`carousel-${id}`);
+      if (slidesContainer) {
+        slidesContainer.style.transform = `translateX(-${state.current * 100}%)`;
+      }
+      
+      const indicatorsContainer = document.getElementById(`indicators-${id}`);
+      if (indicatorsContainer) {
+        const dots = indicatorsContainer.querySelectorAll('span');
+        dots.forEach((dot, index) => {
+          if (index === state.current) {
+            dot.classList.remove('bg-white/30');
+            dot.classList.add('bg-white', 'scale-125');
+          } else {
+            dot.classList.remove('bg-white', 'scale-125');
+            dot.classList.add('bg-white/30');
+          }
+        });
+      }
+    }
+
+    function moveSlide(id, direction) {
+      const state = carouselStates[id];
+      state.current = (state.current + direction + state.total) % state.total;
+      updateCarousel(id);
+    }
+
+    function goToSlide(id, index) {
+      const state = carouselStates[id];
+      state.current = index;
+      updateCarousel(id);
+    }
+
+    // Initialize carousels on page load
+    document.addEventListener('DOMContentLoaded', () => {
+      updateCarousel('doble-estandar');
+      updateCarousel('suite-imperial');
+    });
+
+    // Theme switching logic
+    function toggleTheme() {
+      document.documentElement.classList.toggle('dark');
+      const isDark = document.documentElement.classList.contains('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    }
+    document.getElementById('themeToggle').addEventListener('click', toggleTheme);
+    document.getElementById('themeToggleMobile').addEventListener('click', toggleTheme);
+
+    if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+
+    // Scroll reveal observer
+    function initScrollReveal() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    }
+    document.addEventListener('DOMContentLoaded', initScrollReveal);
+
+    // Mobile navigation drawer toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

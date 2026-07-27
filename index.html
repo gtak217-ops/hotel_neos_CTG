@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Neos Hotel Cartagena | Lujo, Confort y Ubicación Privilegiada en Manga</title>
   <meta name="description" content="Descubra Neos Hotel en Manga, Cartagena. Habitaciones modernas, WiFi de alta velocidad, parqueadero y atención personalizada a 7 min del Centro Histórico. Solicite su cotización al mejor precio garantizado.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23994127'><path d='M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z'/></svg>">
 
   <!-- Tailwind CSS & Plugins -->
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
@@ -170,7 +171,7 @@
 
       <!-- Desktop Links -->
       <div class="hidden lg:flex items-center space-x-8 text-sm font-semibold tracking-wider text-on-surface-variant dark:text-gray-300">
-        <a href="#habitaciones" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Habitaciones</a>
+        <a href="./habitaciones.html" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Habitaciones</a>
         <a href="#servicios" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Servicios</a>
         <a href="#ubicacion" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">Ubicación</a>
         <a href="#viajeros" class="hover:text-primary transition-colors py-1 border-b-2 border-transparent hover:border-primary">¿Por qué elegirnos?</a>
@@ -203,7 +204,7 @@
 
     <!-- Mobile Navigation Drawer -->
     <div id="mobileMenu" class="hidden sm:hidden border-t border-outline-variant/20 bg-surface dark:bg-zinc-900 px-6 py-6 space-y-4 shadow-xl">
-      <a href="#habitaciones" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Habitaciones</a>
+      <a href="./habitaciones.html" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Habitaciones</a>
       <a href="#servicios" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Servicios & Amenidades</a>
       <a href="#ubicacion" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Ubicación Destino Manga</a>
       <a href="#viajeros" class="block font-medium text-lg text-on-surface hover:text-primary py-2 border-b border-surface-container">Para Negocios y Turismo</a>
@@ -243,7 +244,7 @@
           <span>Diseñar Mi Estadía a Medida</span>
           <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
         </a>
-        <a href="#habitaciones" class="w-full sm:w-auto bg-white/15 backdrop-blur-md border border-white/40 text-white px-8 py-4 rounded-lg font-semibold tracking-wide hover:bg-white/25 transition-all duration-300 flex items-center justify-center gap-2 text-base">
+        <a href="./habitaciones.html" class="w-full sm:w-auto bg-white/15 backdrop-blur-md border border-white/40 text-white px-8 py-4 rounded-lg font-semibold tracking-wide hover:bg-white/25 transition-all duration-300 flex items-center justify-center gap-2 text-base">
           <span class="material-symbols-outlined">king_bed</span>
           <span>Ver Habitaciones & Tarifas</span>
         </a>
@@ -1441,7 +1442,38 @@
 
       document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     }
-    document.addEventListener('DOMContentLoaded', initScrollReveal);
+    document.addEventListener('DOMContentLoaded', () => {
+      initScrollReveal();
+      
+      // Auto-select room from query parameter
+      const urlParams = new URLSearchParams(window.location.search);
+      const roomParam = urlParams.get('room');
+      if (roomParam) {
+        const select = document.getElementById('room_preference');
+        if (select) {
+          // Check if option exists, otherwise fall back to matching start of string
+          let matchedOption = false;
+          for (let option of select.options) {
+            if (option.value.toLowerCase().includes(roomParam.toLowerCase()) || 
+                roomParam.toLowerCase().includes(option.value.toLowerCase())) {
+              select.value = option.value;
+              matchedOption = true;
+              break;
+            }
+          }
+          if (matchedOption) {
+            updateFormSummary();
+            setTimeout(() => {
+              const target = document.getElementById('cotizar');
+              if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+                nextStep(2);
+              }
+            }, 400);
+          }
+        }
+      }
+    });
 
     // Mobile Navigation Drawer Toggle
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
